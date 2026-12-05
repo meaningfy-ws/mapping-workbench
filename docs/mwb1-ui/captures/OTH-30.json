@@ -1,0 +1,41 @@
+{
+ "id": "OTH-30",
+ "state": null,
+ "route": "/auth/oauth2/login",
+ "final_url": "/auth/oauth2/login",
+ "title": "",
+ "steps": [],
+ "width": 1600,
+ "elements": [
+  {
+   "tag": "iframe",
+   "role": "application",
+   "type": null,
+   "text": "",
+   "aria": "JSD widget",
+   "name": "JSD widget",
+   "href": null,
+   "title": "JSD widget",
+   "disabled": false,
+   "x": 8,
+   "y": 825,
+   "w": 11,
+   "h": 10
+  }
+ ],
+ "api_calls": [],
+ "console": [
+  {
+   "type": "error",
+   "text": "The above error occurred in the <Page> component:\n\n    at Page (webpack-internal:///./src/pages/auth/oauth2/login.js:21:80)\n    at div\n    at eval (webpack-internal:///./node_modules/@emotion/react/dist/emotion-element-c39617d8.browser.esm.js:60:66)\n    at Container (webpack-internal:///./node_modules/@mui/material/node_modules/@mui/system/esm/Container/createContainer.js:125:17)\n    at div\n    at eval (webpack-internal:///./node_modules/@emotion/react/dist/emotion-element-c39617d8.browser.esm.j"
+  },
+  {
+   "type": "warning",
+   "text": "{msg: An error has occurred checking the feature gate. Only the first occurrence of this error is logged., gateName: use_frontend_feature_encoding_sdk_platform, error: Error: Client must be initialized before using this method\n    at Object.assertReady (https://jsd-w…}"
+  }
+ ],
+ "page_errors": [
+  "[next-auth]: `useSession` must be wrapped in a <SessionProvider />",
+  "[next-auth]: `useSession` must be wrapped in a <SessionProvider />"
+ ]
+}

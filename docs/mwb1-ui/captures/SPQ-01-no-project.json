@@ -1,0 +1,57 @@
+{
+ "id": "SPQ-01",
+ "state": "no-project",
+ "route": "/app/sparql-test-suites",
+ "final_url": "/424",
+ "title": "Mapping Workbench",
+ "steps": [],
+ "width": 1600,
+ "elements": [],
+ "api_calls": [
+  {
+   "method": "GET",
+   "url": "/api/v1/users/me",
+   "status": 200
+  },
+  {
+   "method": "GET",
+   "url": "/api/v1/app/settings",
+   "status": 200
+  },
+  {
+   "method": "GET",
+   "url": "/api/v1/projects?page=0",
+   "status": 200
+  },
+  {
+   "method": "GET",
+   "url": "/api/v1/mapping_packages?page=0",
+   "status": 424
+  },
+  {
+   "method": "GET",
+   "url": "/api/v1/sparql_test_suites?page=0",
+   "status": 200
+  },
+  {
+   "method": "GET",
+   "url": "/api/v1/sparql_test_suites/6b140ba6eb687b428af7df5b/file_resources?page=0",
+   "status": 200
+  }
+ ],
+ "console": [
+  {
+   "type": "error",
+   "text": "Failed to load resource: the server responded with a status of 424 (Failed Dependency)"
+  },
+  {
+   "type": "error",
+   "text": "AxiosError"
+  },
+  {
+   "type": "warning",
+   "text": "{msg: An error has occurred checking the feature gate. Only the first occurrence of this error is logged., gateName: use_frontend_feature_encoding_sdk_platform, error: Error: Client must be initialized before using this method\n    at Object.assertReady (https://jsd-w…}"
+  }
+ ],
+ "page_errors": []
+}

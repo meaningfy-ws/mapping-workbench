@@ -1,0 +1,173 @@
+{
+ "id": "SHELL-02",
+ "state": "error",
+ "route": "/auth/jwt/login",
+ "final_url": "/auth/jwt/login",
+ "title": "Login | Mapping Workbench",
+ "steps": [
+  "fill:input[name=username]|nobody@example.com",
+  "fill:input[name=password]|wrong",
+  "click:button[type=submit]",
+  "wait:1500"
+ ],
+ "width": 1600,
+ "elements": [
+  {
+   "tag": "a",
+   "role": null,
+   "type": null,
+   "text": "",
+   "aria": null,
+   "name": null,
+   "href": "/",
+   "title": null,
+   "disabled": false,
+   "x": 700,
+   "y": 120,
+   "w": 200,
+   "h": 160
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "type": null,
+   "text": "Register",
+   "aria": null,
+   "name": null,
+   "href": "/auth/jwt/register",
+   "title": null,
+   "disabled": false,
+   "x": 711,
+   "y": 334,
+   "w": 56,
+   "h": 17
+  },
+  {
+   "tag": "input",
+   "role": null,
+   "type": "email",
+   "text": "nobody@example.com",
+   "aria": null,
+   "name": "username",
+   "href": null,
+   "title": null,
+   "disabled": false,
+   "x": 549,
+   "y": 387,
+   "w": 502,
+   "h": 53
+  },
+  {
+   "tag": "input",
+   "role": null,
+   "type": "password",
+   "text": "wrong",
+   "aria": null,
+   "name": "password",
+   "href": null,
+   "title": null,
+   "disabled": false,
+   "x": 549,
+   "y": 466,
+   "w": 502,
+   "h": 53
+  },
+  {
+   "tag": "input",
+   "role": null,
+   "type": "checkbox",
+   "text": "on",
+   "aria": "controlled checkbox",
+   "name": "remember_me",
+   "href": null,
+   "title": null,
+   "disabled": false,
+   "x": 548,
+   "y": 544,
+   "w": 42,
+   "h": 42
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "type": "submit",
+   "text": "Log In",
+   "aria": null,
+   "name": null,
+   "href": null,
+   "title": null,
+   "disabled": false,
+   "x": 548,
+   "y": 646,
+   "w": 504,
+   "h": 48
+  },
+  {
+   "tag": "iframe",
+   "role": "application",
+   "type": null,
+   "text": "",
+   "aria": "JSD widget",
+   "name": "JSD widget",
+   "href": null,
+   "title": "JSD widget",
+   "disabled": false,
+   "x": 8,
+   "y": 755,
+   "w": 70,
+   "h": 80
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "type": "button",
+   "text": "Sign in with Google",
+   "aria": null,
+   "name": null,
+   "href": null,
+   "title": null,
+   "disabled": false,
+   "x": 548,
+   "y": 766,
+   "w": 504,
+   "h": 43
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "type": "button",
+   "text": "",
+   "aria": null,
+   "name": null,
+   "href": null,
+   "title": null,
+   "disabled": false,
+   "x": 1524,
+   "y": 768,
+   "w": 44,
+   "h": 44
+  }
+ ],
+ "api_calls": [
+  {
+   "method": "POST",
+   "url": "/api/v1/auth/jwt/login",
+   "status": 400
+  }
+ ],
+ "console": [
+  {
+   "type": "warning",
+   "text": "{msg: An error has occurred checking the feature gate. Only the first occurrence of this error is logged., gateName: use_frontend_feature_encoding_sdk_platform, error: Error: Client must be initialized before using this method\n    at Object.assertReady (https://jsd-w…}"
+  },
+  {
+   "type": "error",
+   "text": "Failed to load resource: the server responded with a status of 400 (Bad Request)"
+  },
+  {
+   "type": "error",
+   "text": "HTTPException"
+  }
+ ],
+ "page_errors": []
+}

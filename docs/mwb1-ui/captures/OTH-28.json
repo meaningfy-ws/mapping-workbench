@@ -1,0 +1,54 @@
+{
+ "id": "OTH-28",
+ "state": null,
+ "route": "/auth/firebase/login",
+ "final_url": "/auth/firebase/login",
+ "title": "400: Issuer mismatch, currently using JWT | Mapping Workbench",
+ "steps": [],
+ "width": 1600,
+ "elements": [
+  {
+   "tag": "button",
+   "role": null,
+   "type": "button",
+   "text": "",
+   "aria": null,
+   "name": null,
+   "href": null,
+   "title": null,
+   "disabled": false,
+   "x": 1524,
+   "y": 768,
+   "w": 44,
+   "h": 44
+  }
+ ],
+ "api_calls": [],
+ "console": [
+  {
+   "type": "error",
+   "text": "Failed to load resource: net::ERR_NETWORK_CHANGED"
+  },
+  {
+   "type": "error",
+   "text": "Failed to load resource: net::ERR_NETWORK_CHANGED"
+  },
+  {
+   "type": "error",
+   "text": "Failed to load resource: net::ERR_NETWORK_CHANGED"
+  },
+  {
+   "type": "error",
+   "text": "Failed to load resource: net::ERR_NETWORK_CHANGED"
+  },
+  {
+   "type": "error",
+   "text": "Failed to load resource: net::ERR_NETWORK_CHANGED"
+  },
+  {
+   "type": "error",
+   "text": "Failed to load resource: net::ERR_NETWORK_CHANGED"
+  }
+ ],
+ "page_errors": []
+}

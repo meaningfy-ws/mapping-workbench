@@ -1,0 +1,47 @@
+{
+ "id": "OTH-18",
+ "state": null,
+ "route": "/components/lists/grouped-lists",
+ "final_url": "/components/lists/grouped-lists",
+ "title": "",
+ "steps": [],
+ "width": 1600,
+ "elements": [
+  {
+   "tag": "iframe",
+   "role": "application",
+   "type": null,
+   "text": "",
+   "aria": "JSD widget",
+   "name": "JSD widget",
+   "href": null,
+   "title": "JSD widget",
+   "disabled": false,
+   "x": 8,
+   "y": 825,
+   "w": 11,
+   "h": 10
+  }
+ ],
+ "api_calls": [
+  {
+   "method": "GET",
+   "url": "/api/v1/users/me",
+   "status": 200
+  }
+ ],
+ "console": [
+  {
+   "type": "error",
+   "text": "The above error occurred in the <Context.Consumer> component:\n\n    at ProjectsProvider (webpack-internal:///./src/contexts/projects/projects-provider.js:44:23)\n    at RTL (webpack-internal:///./src/components/rtl.js:30:24)\n    at DefaultPropsProvider (webpack-internal:///./node_modules/@mui/material/node_modules/@mui/system/esm/DefaultPropsProvider/DefaultPropsProvider.js:21:20)\n    at RtlProvider (webpack-internal:///./node_modules/@mui/material/node_modules/@mui/system/esm/RtlProvider/index.js"
+  },
+  {
+   "type": "warning",
+   "text": "{msg: An error has occurred checking the feature gate. Only the first occurrence of this error is logged., gateName: use_frontend_feature_encoding_sdk_platform, error: Error: Client must be initialized before using this method\n    at Object.assertReady (https://jsd-w…}"
+  }
+ ],
+ "page_errors": [
+  "Objects are not valid as a React child (found: object with keys {page}). If you meant to render a collection of children, use an array instead.",
+  "Objects are not valid as a React child (found: object with keys {page}). If you meant to render a collection of children, use an array instead."
+ ]
+}

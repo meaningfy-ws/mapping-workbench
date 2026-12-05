@@ -1,0 +1,80 @@
+{
+ "id": "SHELL-08",
+ "state": null,
+ "route": "/under-construction",
+ "final_url": "/under-construction",
+ "title": "Error: Under Construction | Mapping Workbench",
+ "steps": [],
+ "width": 1600,
+ "elements": [
+  {
+   "tag": "a",
+   "role": null,
+   "type": null,
+   "text": "Back to Home",
+   "aria": null,
+   "name": null,
+   "href": "/",
+   "title": null,
+   "disabled": false,
+   "x": 737,
+   "y": 697,
+   "w": 127,
+   "h": 43
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "type": "button",
+   "text": "",
+   "aria": null,
+   "name": null,
+   "href": null,
+   "title": null,
+   "disabled": false,
+   "x": 1524,
+   "y": 768,
+   "w": 44,
+   "h": 44
+  },
+  {
+   "tag": "iframe",
+   "role": "application",
+   "type": null,
+   "text": "",
+   "aria": "JSD widget",
+   "name": "JSD widget",
+   "href": null,
+   "title": "JSD widget",
+   "disabled": false,
+   "x": 8,
+   "y": 825,
+   "w": 11,
+   "h": 10
+  }
+ ],
+ "api_calls": [
+  {
+   "method": "GET",
+   "url": "/api/v1/users/me",
+   "status": 200
+  },
+  {
+   "method": "GET",
+   "url": "/api/v1/app/settings",
+   "status": 200
+  },
+  {
+   "method": "GET",
+   "url": "/api/v1/projects?page=0",
+   "status": 200
+  }
+ ],
+ "console": [
+  {
+   "type": "warning",
+   "text": "{msg: An error has occurred checking the feature gate. Only the first occurrence of this error is logged., gateName: use_frontend_feature_encoding_sdk_platform, error: Error: Client must be initialized before using this method\n    at Object.assertReady (https://jsd-w…}"
+  }
+ ],
+ "page_errors": []
+}

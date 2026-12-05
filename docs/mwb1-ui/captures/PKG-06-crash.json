@@ -1,0 +1,75 @@
+{
+ "id": "PKG-06",
+ "state": null,
+ "route": "/app/mapping-packages/6b140b89eb687b428af7d848/states",
+ "final_url": "/app/mapping-packages/6b140b89eb687b428af7d848/states",
+ "title": "",
+ "steps": [],
+ "width": 1600,
+ "elements": [
+  {
+   "tag": "iframe",
+   "role": "application",
+   "type": null,
+   "text": "",
+   "aria": "JSD widget",
+   "name": "JSD widget",
+   "href": null,
+   "title": "JSD widget",
+   "disabled": false,
+   "x": 8,
+   "y": 755,
+   "w": 70,
+   "h": 80
+  }
+ ],
+ "api_calls": [
+  {
+   "method": "GET",
+   "url": "/api/v1/users/me",
+   "status": 200
+  },
+  {
+   "method": "GET",
+   "url": "/api/v1/projects?page=0",
+   "status": 200
+  },
+  {
+   "method": "GET",
+   "url": "/api/v1/app/settings",
+   "status": 200
+  }
+ ],
+ "console": [
+  {
+   "type": "error",
+   "text": "The above error occurred in the <SorterHeader> component:\n\n    at SorterHeader (webpack-internal:///./src/sections/app/mapping-package/state/list-table.js:91:27)\n    at tr\n    at eval (webpack-internal:///./node_modules/@emotion/react/dist/emotion-element-c39617d8.browser.esm.js:60:66)\n    at TableRow (webpack-internal:///./node_modules/@mui/material/TableRow/TableRow.js:79:85)\n    at thead\n    at eval (webpack-internal:///./node_modules/@emotion/react/dist/emotion-element-c39617d8.browser.esm.j"
+  },
+  {
+   "type": "error",
+   "text": "The above error occurred in the <SorterHeader> component:\n\n    at SorterHeader (webpack-internal:///./src/sections/app/mapping-package/state/list-table.js:91:27)\n    at tr\n    at eval (webpack-internal:///./node_modules/@emotion/react/dist/emotion-element-c39617d8.browser.esm.js:60:66)\n    at TableRow (webpack-internal:///./node_modules/@mui/material/TableRow/TableRow.js:79:85)\n    at thead\n    at eval (webpack-internal:///./node_modules/@emotion/react/dist/emotion-element-c39617d8.browser.esm.j"
+  },
+  {
+   "type": "error",
+   "text": "The above error occurred in the <SorterHeader> component:\n\n    at SorterHeader (webpack-internal:///./src/sections/app/mapping-package/state/list-table.js:91:27)\n    at tr\n    at eval (webpack-internal:///./node_modules/@emotion/react/dist/emotion-element-c39617d8.browser.esm.js:60:66)\n    at TableRow (webpack-internal:///./node_modules/@mui/material/TableRow/TableRow.js:79:85)\n    at thead\n    at eval (webpack-internal:///./node_modules/@emotion/react/dist/emotion-element-c39617d8.browser.esm.j"
+  },
+  {
+   "type": "error",
+   "text": "The above error occurred in the <SorterHeader> component:\n\n    at SorterHeader (webpack-internal:///./src/sections/app/mapping-package/state/list-table.js:91:27)\n    at tr\n    at eval (webpack-internal:///./node_modules/@emotion/react/dist/emotion-element-c39617d8.browser.esm.js:60:66)\n    at TableRow (webpack-internal:///./node_modules/@mui/material/TableRow/TableRow.js:79:85)\n    at thead\n    at eval (webpack-internal:///./node_modules/@emotion/react/dist/emotion-element-c39617d8.browser.esm.j"
+  },
+  {
+   "type": "warning",
+   "text": "{msg: An error has occurred checking the feature gate. Only the first occurrence of this error is logged., gateName: use_frontend_feature_encoding_sdk_platform, error: Error: Client must be initialized before using this method\n    at Object.assertReady (https://jsd-w…}"
+  }
+ ],
+ "page_errors": [
+  "Cannot read properties of undefined (reading 'column')",
+  "Cannot read properties of undefined (reading 'column')",
+  "Cannot read properties of undefined (reading 'column')",
+  "Cannot read properties of undefined (reading 'column')",
+  "Cannot read properties of undefined (reading 'column')",
+  "Cannot read properties of undefined (reading 'column')",
+  "Cannot read properties of undefined (reading 'column')",
+  "Cannot read properties of undefined (reading 'column')"
+ ]
+}
