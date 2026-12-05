@@ -2,13 +2,18 @@ import asyncio
 
 from mapping_workbench.backend.config import settings
 from mapping_workbench.backend.core.services.project_initilisers import init_project_models
+from mapping_workbench.backend.database.adapters.gridfs_storage import AsyncGridFSStorage
 from mapping_workbench.backend.database.adapters.mongodb import DB
 from mapping_workbench.backend.task_manager.adapters.task import Task
 from mapping_workbench.backend.task_manager.entrypoints import AppTaskManager
 
 
 async def init_task():
-    await init_project_models(mongodb_database=DB.get_loop_database())
+    mongodb_database = DB.get_loop_database()
+    # GridFS caches its database at class level; bind it to this task's loop too, else saving a
+    # package state fails with "Future attached to a different loop"
+    AsyncGridFSStorage.set_mongo_database(mongodb_database)
+    await init_project_models(mongodb_database=mongodb_database)
 
 
 def loop_task(task_to_run, *args):
