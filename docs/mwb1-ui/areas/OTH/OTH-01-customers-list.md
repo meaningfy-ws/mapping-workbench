@@ -27,15 +27,32 @@ OTH-02/03. No menu or MWB page links here.
 
 ## Active elements
 
-Same elements as ADM-01 (E01–E11), with the same behaviour: Add / Import / Export do nothing; tabs,
+Same elements as ADM-01 (E01–E11, with E07a–b and E08a–e), with the same behaviour: Add / Import / Export do nothing; tabs,
 search, sort and pagination work on the fake data; row links go to the literal
 `/app/customers/:customerId` (OTH-02) and `/app/customers/:customerId/edit` (OTH-03).
 
 | id | maps to | note |
 |---|---|---|
-| OTH-01.E01–E11 | ADM-01.E01–E11 | identical |
+| OTH-01.E01 | ADM-01.E01 | identical |
+| OTH-01.E02 | ADM-01.E02 | identical |
+| OTH-01.E03 | ADM-01.E03 | identical |
+| OTH-01.E04 | ADM-01.E04 | identical |
+| OTH-01.E05 | ADM-01.E05 | identical |
+| OTH-01.E06 | ADM-01.E06 | identical |
+| OTH-01.E07a | ADM-01.E07a | identical |
+| OTH-01.E07b | ADM-01.E07b | identical |
+| OTH-01.E08a | ADM-01.E08a | identical |
+| OTH-01.E08b | ADM-01.E08b | identical |
+| OTH-01.E08c | ADM-01.E08c | identical |
+| OTH-01.E08d | ADM-01.E08d | identical |
+| OTH-01.E08e | ADM-01.E08e | identical |
+| OTH-01.E09 | ADM-01.E09 | identical |
+| OTH-01.E10 | ADM-01.E10 | identical |
+| OTH-01.E11 | ADM-01.E11 | identical |
 
-Check (phase 3): 63 interactive nodes: 35 page nodes (as ADM-01, all matched) and 28 shell nodes.
+Check: 63 interactive nodes = 35 page + 28 shell.
+
+Detail (phase 3): 63 interactive nodes: 35 page nodes (as ADM-01, all matched) and 28 shell nodes.
 
 ## States
 

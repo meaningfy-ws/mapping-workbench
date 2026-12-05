@@ -27,7 +27,9 @@ the home guide and the menu); this route only adds a heading and breadcrumb.
 | OTH-04.E01 | title | link | App | navigate | — | HOME-01 |
 | OTH-04.E02 | tree | tree items | (node) | click expands/collapses; the click handler only logs to the console (`tree-view.js:39`) | — | `img/OTH-04-expanded.png` |
 
-Check (phase 3): 30 interactive nodes: 2 page nodes (E01, the tree root E02; children are nested in
+Check: 30 interactive nodes = 2 page + 28 shell.
+
+Detail (phase 3): 30 interactive nodes: 2 page nodes (E01, the tree root E02; children are nested in
 the root item) and 28 shell nodes.
 
 ## States

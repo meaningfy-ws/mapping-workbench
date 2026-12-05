@@ -37,7 +37,9 @@ Title "Account"; tabs General / Team / Notifications / Security; the tab content
 | ADM-06.E10 | Security | password input (disabled) + button | Password (sample "Thebestpasswordever123#"), Edit | local only | — | — |
 | ADM-06.E11 | Security | buttons | Set Up (authenticator app), Set Up (text message) | nothing | — | — |
 
-Check (phase 3): default capture 40 interactive nodes: 12 page nodes — E01 (4 tabs), E02, E03 (2),
+Check: 40 interactive nodes = 12 page + 28 shell.
+
+Detail (phase 3): default capture 40 interactive nodes: 12 page nodes — E01 (4 tabs), E02, E03 (2),
 E04 (2), E05 (2), E06 — all matched; 28 shell nodes. Team 9, Notifications 7, Security 9 page nodes
 (4 tabs + E07–E08, E09, E10–E11 and the login-history table region).
 

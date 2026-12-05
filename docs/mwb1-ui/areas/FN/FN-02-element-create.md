@@ -31,7 +31,9 @@ Back link; card "Create Field" with four text fields; action card.
 | FN-02.E06 | actions | submit button | Create | validates, adds the session project, creates; toast "Element Created" | `POST /fields_registry/elements/create` (201) | FN-01 |
 | FN-02.E07 | actions | link button | Cancel | navigate | — | FN-01 |
 
-Check (phase 3): 35 interactive nodes: 7 page nodes (E01–E07, all matched) and 28 shell nodes
+Check: 35 interactive nodes = 7 page + 28 shell.
+
+Detail (phase 3): 35 interactive nodes: 7 page nodes (E01–E07, all matched) and 28 shell nodes
 (SHELL-01).
 
 ## States

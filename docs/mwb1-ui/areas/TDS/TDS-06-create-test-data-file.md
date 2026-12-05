@@ -52,6 +52,8 @@ Content editor, Upload File); extra card (Identifier); action card (Create, Canc
 - Two places to give content (editor and file) with no indication which one wins (the file, server
   side: `mapping_workbench/backend/file_resource/models/file_resource.py:45@6cb1672c`).
 
-Check: the default capture lists 40 interactive nodes: 12 page nodes (back link, title, description,
+Check: 40 interactive nodes = 12 page + 28 shell.
+
+Detail: the default capture lists 40 interactive nodes: 12 page nodes (back link, title, description,
 path, filename, format select + its input, Upload File label + file input, identifier, Create,
 Cancel — matched to E01–E11; the editor E07 is not in the snapshot) and 28 shell nodes (SHELL-01).

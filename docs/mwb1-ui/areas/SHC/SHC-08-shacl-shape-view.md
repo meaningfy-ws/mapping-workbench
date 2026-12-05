@@ -27,7 +27,9 @@ Meant as a read-only view of one shape file. As built (same defect as SPQ-08) it
 
 Not acted on: E04.
 
-Check (phase 3): 32 interactive nodes: 4 page nodes, all matched; 28 shell nodes.
+Check: 32 interactive nodes = 4 page + 28 shell.
+
+Detail (phase 3): 32 interactive nodes: 4 page nodes, all matched; 28 shell nodes.
 
 ## States
 

@@ -52,7 +52,9 @@ class), iterator XPath and SDK range (`ConceptualMappingGroup.group_name`,
 API calls on load: `GET /conceptual_mapping_group?project_id=…&page=0&limit=25`
 (API-CONCEPTUAL-MAPPING-GROUP-01) → 200 `{"items": []}`; shell calls.
 
-Check (phase 3): 41 interactive nodes: 13 page nodes, all matched (E01, E02, the table scroll region,
+Check: 41 interactive nodes = 13 page + 28 shell.
+
+Detail (phase 3): 41 interactive nodes: 13 page nodes, all matched (E01, E02, the table scroll region,
 E04–E08, E09, 4 × E10) and 28 shell nodes.
 
 ## States

@@ -60,7 +60,9 @@ Not acted on (a ZIP import is a heavy action on shared data): E20 was captured u
 E23 was captured up to the dialog and closed (Assign was not pressed); E16 was confirmed only on the
 `ZZ capture` suite (that was deleted from SPQ-04, see there).
 
-Check (phase 3): the default capture lists 48 interactive nodes: 20 page nodes (E01–E12, E18–E19 and
+Check: 48 interactive nodes = 20 page + 28 shell.
+
+Detail (phase 3): the default capture lists 48 interactive nodes: 20 page nodes (E01–E12, E18–E19 and
 the table scroll container), all matched, and 28 shell nodes (SHELL-01). The expanded capture has
 965 nodes: the 20 above plus one "Edit" (E17) per query, 917 in all.
 
@@ -77,7 +79,8 @@ the table scroll container), all matched, and 28 shell nodes (SHELL-01). The exp
 | to-packages | `img/SPQ-01-to-packages.png` | "Mapping Packages" dialog with All Packages + one package and a green Assign button; no Cancel/close button (close by clicking outside) |
 | delete-confirm | `img/SPQ-01-delete-confirm.png` | "Delete It? / Are you sure you want to delete it?" No / Yes (on the `ZZ capture` row) |
 | created | `img/SPQ-02-created.png` | the list after SPQ-02 Create: toast "SPARQL Test Suite created", new row |
-| empty | not reachable | the project always has `cm_assertions`; the empty table looks like search-empty |
+| empty | `img/SPQ-01-empty.png` | empty project "ZZ capture empty project" (non-admin user `zz-capture`): as search-empty — tabs, search, Import, Add, "To Packages" bar, header row, pagination; no rows, no message. `GET /sparql_test_suites?project=…&page=0` 200. 44 interactive nodes (`captures/SPQ-01-empty.json`). |
+| no-project | `img/SPQ-01-no-project.png` | user with no session project: `GET /sparql_test_suites?page=0` without `project` returns every project's suites (200), `GET /mapping_packages?page=0` returns 424 and the page is sent to `/424` (SHELL-06). |
 
 API calls on load: `GET /sparql_test_suites?project=…&page=0`, `GET /mapping_packages?project=…`
 (for the Packages column and the assign dialog), then **one `GET /sparql_test_suites/{id}/file_resources`

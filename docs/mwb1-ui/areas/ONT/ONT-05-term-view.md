@@ -50,5 +50,7 @@ Delete text buttons.
 
 ## Check
 
+Check: 32 interactive nodes = 4 page + 28 shell.
+
 Default capture: 32 interactive nodes = 4 page nodes (E01–E04), all matched, + 28 shell nodes
 (SHELL-01).

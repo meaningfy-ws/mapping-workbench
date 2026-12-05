@@ -43,6 +43,8 @@ Add one CSV or JSON lookup file to a collection by typing its content or choosin
 - The back link says "Resource Files" while the page it returns to says "Resource Manager".
 - Content is not validated against the format (any text is accepted as JSON or CSV).
 
-Check: the default capture lists 39 interactive nodes: 11 page nodes (back link, title, description,
+Check: 39 interactive nodes = 11 page + 28 shell.
+
+Detail: the default capture lists 39 interactive nodes: 11 page nodes (back link, title, description,
 path, filename, format select + input, Upload File label + file input, Create, Cancel — matched to
 E01–E10) and 28 shell nodes.

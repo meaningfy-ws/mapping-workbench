@@ -77,7 +77,8 @@ Dialogs:
 | to-packages | `img/TDS-01-to-packages.png` | one suite selected; dialog shows the package **unchecked** although the suite is already in it (not assigned) |
 | search | `img/TDS-01-search.png` | "cn" → 2 suites |
 | sorted | `img/TDS-01-sorted.png` | sorted by title |
-| empty | not captured | the project has suites; with none, the table shows only the header and "Showing 0" |
+| empty | `img/TDS-01-empty.png` | empty project "ZZ capture empty project" (non-admin user `zz-capture`): tabs, search, Import, Create, "To Packages" bulk bar, header row and pagination; no rows and no empty-state message or call to action. `GET /test_data_suites?project=…&page=0` 200. 46 interactive nodes (`captures/TDS-01-empty.json`). |
+| no-project | `img/TDS-01-no-project.png` | user with no session project: the page requests `GET /test_data_suites?page=0` without `project` (200, **every project's suites**, then their file resources) and `GET /mapping_packages?page=0` (424), and is sent to `/424` (SHELL-06); the image is the splash during that redirect. |
 
 API calls on load: `GET /test_data_suites?project=…&page=0`, `GET /mapping_packages?project=…&page=0`,
 then one `GET /test_data_suites/{id}/file_resources?page=0` per suite (6 calls), all 200.
@@ -98,6 +99,8 @@ then one `GET /test_data_suites/{id}/file_resources?page=0` per suite (6 calls),
   not visible in the dark theme.
 - Search covers `title` and `package`, but suites have no `package` field (`index.js:57`).
 
-Check: the default capture lists 65 interactive nodes: 37 page nodes (4 tabs, search icon + input,
+Check: 65 interactive nodes = 37 page + 28 shell.
+
+Detail: the default capture lists 65 interactive nodes: 37 page nodes (4 tabs, search icon + input,
 Import, Create, To Packages, select-all, 2 sort headers, table scroll region, 6 × (checkbox, chevron,
 actions), 6 pagination controls — all matched to E01–E22) and 28 shell nodes (SHELL-01).

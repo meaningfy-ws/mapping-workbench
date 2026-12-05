@@ -30,7 +30,9 @@ Element Type, then unlabelled lists of versions and descriptions.
 
 Load: `GET /fields_registry/elements/{id}` (`view.js:35`).
 
-Check (phase 3): 30 interactive nodes: 2 page nodes (E01, E02) and 28 shell nodes (SHELL-01).
+Check: 30 interactive nodes = 2 page + 28 shell.
+
+Detail (phase 3): 30 interactive nodes: 2 page nodes (E01, E02) and 28 shell nodes (SHELL-01).
 
 ## States
 

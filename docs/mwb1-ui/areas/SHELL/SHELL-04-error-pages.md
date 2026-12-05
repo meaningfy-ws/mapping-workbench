@@ -13,10 +13,18 @@ no app shell (no menu, no stepper), only the floating settings and help buttons.
 
 ## Active elements (each page)
 
+Ids are given for SHELL-04; SHELL-05..08 have the same three elements (`SHELL-0n.E01`..`E03`).
+
 | id | kind | label | does | leads to |
 |---|---|---|---|---|
-| SHELL-0n.E01 | link | Back to Home | navigate | `/` |
-| SHELL-0n.E02 | floating button / iframe | settings, help | as SHELL-01.E33, E43 | — |
+| SHELL-04.E01 | link | Back to Home | navigate | `/` |
+| SHELL-04.E02 | floating button | settings | as SHELL-01.E33 | — |
+| SHELL-04.E03 | floating iframe | help | as SHELL-01.E43 | — |
+
+Check: 3 interactive nodes = 3 page + 0 shell.
+
+Detail: each of `captures/SHELL-04.json` … `SHELL-08.json` lists the same 3 nodes (link, settings
+button, help iframe); the pages have no app shell.
 
 ## Observations
 

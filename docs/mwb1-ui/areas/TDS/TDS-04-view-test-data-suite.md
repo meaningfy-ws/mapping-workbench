@@ -40,5 +40,7 @@ action card (Edit, Delete).
 - The view shows nothing the list does not: no files, no package membership, no created date.
 - Delete has no confirmation here, unlike the list (TDS-01.E18).
 
-Check: the default capture lists 32 interactive nodes: 4 page nodes (E01–E04, all matched) and 28
+Check: 32 interactive nodes = 4 page + 28 shell.
+
+Detail: the default capture lists 32 interactive nodes: 4 page nodes (E01–E04, all matched) and 28
 shell nodes (SHELL-01).

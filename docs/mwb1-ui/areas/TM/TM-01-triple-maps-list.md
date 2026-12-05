@@ -68,7 +68,9 @@ Repeated per row: E15, E16, E19.
 
 Load: shell calls, `GET /mapping_packages?project=…&page=0`, `GET /generic_triple_map_fragments?project=…&page=0` (all 86 in one response).
 
-Check (phase 3): the capture lists 96 interactive nodes: 68 page nodes (2 tabs, search icon and input,
+Check: 96 interactive nodes = 68 page + 28 shell.
+
+Detail (phase 3): the capture lists 96 interactive nodes: 68 page nodes (2 tabs, search icon and input,
 Upload, Add, the table region, 2 sort headers, 25 chevrons, 25 action buttons, rows per page, 8 page
 buttons; matched to E01–E25) and 28 shell nodes (SHELL-01). E05, E16 and the dialogs appear in their
 states.

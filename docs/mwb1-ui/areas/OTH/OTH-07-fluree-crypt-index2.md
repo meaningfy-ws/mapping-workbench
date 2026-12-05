@@ -23,7 +23,9 @@ capture because the page rendered twice).
 
 None (0 page nodes).
 
-Check (phase 3): 28 interactive nodes, all shell (SHELL-01).
+Check: 28 interactive nodes = 0 page + 28 shell.
+
+Detail (phase 3): 28 interactive nodes, all shell (SHELL-01).
 
 ## States
 

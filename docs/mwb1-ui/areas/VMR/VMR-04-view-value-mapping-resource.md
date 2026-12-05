@@ -41,4 +41,6 @@ Show a collection's title and description with Edit and Delete. Both buttons are
   (unused variable there). The switch also references `paths.app.resource_collections`, which does
   not exist.
 
-Check: the default capture lists 32 interactive nodes: 4 page nodes (E01–E04) and 28 shell nodes.
+Check: 32 interactive nodes = 4 page + 28 shell.
+
+Detail: the default capture lists 32 interactive nodes: 4 page nodes (E01–E04) and 28 shell nodes.

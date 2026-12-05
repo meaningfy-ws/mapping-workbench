@@ -50,7 +50,9 @@ Same as SPQ-01: Quality Control tabs, toolbar (search, "Import SHACL Test Suites
 
 Not acted on: E20 (import) and E06/Assign on real data. E16 was confirmed on the ZZ suite only.
 
-Check (phase 3): 48 interactive nodes: 20 page nodes (E01–E12, E18–E19, scroll container), all
+Check: 48 interactive nodes = 20 page + 28 shell.
+
+Detail (phase 3): 48 interactive nodes: 20 page nodes (E01–E12, E18–E19, scroll container), all
 matched; 28 shell nodes.
 
 ## States

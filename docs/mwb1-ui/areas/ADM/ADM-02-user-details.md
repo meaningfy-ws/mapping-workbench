@@ -32,12 +32,16 @@ cards Basic Details (with Reset Password), Payment (Create Invoice, Resend Due I
 | ADM-02.E02 | header | link | Edit | navigate to the literal `/app/customers/:customerId/edit` | — | OTH-03 |
 | ADM-02.E03 | header | button | Actions | nothing (no menu) | — | — |
 | ADM-02.E04 | tabs | tabs | Details / Invoices / Logs | switch to the fake invoices and logs | — | — |
-| ADM-02.E05 | Payment | buttons | Create Invoice, Resend Due Invoices | nothing | — | — |
+| ADM-02.E05a | Payment | button | Create Invoice | nothing | — | — |
+| ADM-02.E05b | Payment | button | Resend Due Invoices | nothing | — | — |
 | ADM-02.E06 | Basic Details | button | Reset Password | nothing | — | — |
-| ADM-02.E07 | Emails | select + button | (Resend last invoice / Send password reset / Send verification), Send email | nothing | — | — |
+| ADM-02.E07a | Emails | select | (Resend last invoice / Send password reset / Send verification) | nothing | — | — |
+| ADM-02.E07b | Emails | button | Send email | nothing | — | — |
 | ADM-02.E08 | Data Management | button | Delete Account | nothing | — | — |
 
-Check (phase 3): 40 interactive nodes: 12 page nodes — E01–E03, E04 (3), E05 (2), E06, E07 (2),
+Check: 40 interactive nodes = 12 page + 28 shell.
+
+Detail (phase 3): 40 interactive nodes: 12 page nodes — E01–E03, E04 (3), E05 (2), E06, E07 (2),
 E08 — all matched; 28 shell nodes (SHELL-01).
 
 ## States

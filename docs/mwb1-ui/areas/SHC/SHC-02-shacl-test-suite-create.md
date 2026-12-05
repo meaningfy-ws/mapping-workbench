@@ -28,7 +28,9 @@ the Type field.
 | SHC-02.E06 | Actions | submit | Create | creates; toast "SHACL Test Suite created" | `POST /shacl_test_suites` | SHC-01 |
 | SHC-02.E07 | Actions | link button | Cancel | navigate | — | SHC-01 |
 
-Check (phase 3): 37 interactive nodes: 9 page nodes (E01–E07 plus the two `<li>` wrappers of E04/E05),
+Check: 37 interactive nodes = 9 page + 28 shell.
+
+Detail (phase 3): 37 interactive nodes: 9 page nodes (E01–E07 plus the two `<li>` wrappers of E04/E05),
 all matched; 28 shell nodes.
 
 ## States

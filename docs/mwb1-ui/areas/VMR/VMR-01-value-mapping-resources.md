@@ -68,6 +68,8 @@ RML mappings), create one, upload files into one, and assign collections to mapp
 - The `Default` collection's `file_resources` array is empty in the API while 56 files point to it
   (`GET /resource_collections` vs `GET /resource_collections/{id}/file_resources`).
 
-Check: the default capture lists 47 interactive nodes: 19 page nodes (2 tabs, search icon + input,
+Check: 47 interactive nodes = 19 page + 28 shell.
+
+Detail: the default capture lists 47 interactive nodes: 19 page nodes (2 tabs, search icon + input,
 Add, To Packages, table region, select all, 2 sort headers, row checkbox, chevron, actions, 6
 pagination controls — matched to E01–E16) and 28 shell nodes (SHELL-01).

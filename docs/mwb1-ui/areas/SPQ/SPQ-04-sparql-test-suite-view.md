@@ -32,7 +32,9 @@ suite's queries, type or packages.
 | SPQ-04.E03 | Actions | button | Edit | navigate | — | SPQ-03 |
 | SPQ-04.E04 | Actions | button | Delete | **deletes the suite at once, no confirmation** (`file-collection-basic-details.js:59`), with all its queries and package links; then navigates to the list | `DELETE /sparql_test_suites/{id}` | SPQ-01 |
 
-Check (phase 3): 32 interactive nodes: 4 page nodes (E01–E04), all matched; 28 shell nodes.
+Check: 32 interactive nodes = 4 page + 28 shell.
+
+Detail (phase 3): 32 interactive nodes: 4 page nodes (E01–E04), all matched; 28 shell nodes.
 
 ## States
 

@@ -77,7 +77,9 @@ create the Default package; (4) toast "Project Created"; (5) reload the project 
 eForms: start the fields import (E15) and term discovery (E14); (7) **make the new project the
 session project** (`POST /users/set_project_for_current_user_session`) and reload on `/`.
 
-Check (phase 3): the default capture lists 46 interactive nodes: 18 page nodes — E01–E11 (11),
+Check: 46 interactive nodes = 18 page + 28 shell.
+
+Detail (phase 3): the default capture lists 46 interactive nodes: 18 page nodes — E01–E11 (11),
 E12 (2 nodes: combobox and hidden input), E13–E15 (3), E18, E19 — all matched (E16–E17 appear only
 with E15 ticked); 28 shell nodes (SHELL-01).
 

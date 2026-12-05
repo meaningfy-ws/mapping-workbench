@@ -65,6 +65,8 @@ Upload, Add; toggle bar; card grid or rows; pagination.
   A client that omits `content` gets an empty file (seen with the first ZZ upload).
 - "Created at" shows raw UTC ISO time.
 
-Check: the default capture (ZZ collection, 3 files) lists 43 interactive nodes: 15 page nodes
+Check: 43 interactive nodes = 15 page + 28 shell.
+
+Detail: the default capture (ZZ collection, 3 files) lists 43 interactive nodes: 15 page nodes
 (Upload, Add, 2 breadcrumb links, 2 toggles, 3 card menus, 6 pagination controls — matched to
 E01–E11; card titles are not in the snapshot) and 28 shell nodes (SHELL-01).

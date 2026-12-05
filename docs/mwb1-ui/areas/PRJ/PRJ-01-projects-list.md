@@ -44,7 +44,9 @@ project*: every other page of the app shows the data of that one project).
 | PRJ-01.E12 | pagination | select | rows per page (5/10/25/50/All) | client-side paging | — | — |
 | PRJ-01.E13 | pagination | icon buttons | first / previous / page n / next / last | client-side paging | — | — |
 
-Check (phase 3): the default capture lists 47 interactive nodes: 19 page nodes — E01, E02 (2 nodes:
+Check: 47 interactive nodes = 19 page + 28 shell.
+
+Detail (phase 3): the default capture lists 47 interactive nodes: 19 page nodes — E01, E02 (2 nodes:
 icon + input), E03, E04 (4 headers), E05 and E06 on 2 rows (4 nodes), the table scroll region (1),
 E12, E13 (5 nodes) — all matched; 28 shell nodes (SHELL-01). The row menu adds 5 nodes (E07–E11,
 `captures/PRJ-01-actions.json`).

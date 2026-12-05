@@ -35,7 +35,9 @@ fields, the demo mapping suite). It runs inside the request, not as a task. The 
 with 403 unless `DEMO_ENV=1` (`routes.py:21`); this local stack does not set it, so here the button
 would only show an error toast.
 
-Check (phase 3): the default capture lists 29 interactive nodes: 1 page node (E01, matched) and 28
+Check: 29 interactive nodes = 1 page + 28 shell.
+
+Detail (phase 3): the default capture lists 29 interactive nodes: 1 page node (E01, matched) and 28
 shell nodes (SHELL-01).
 
 ## States

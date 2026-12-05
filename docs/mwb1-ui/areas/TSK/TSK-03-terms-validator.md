@@ -32,7 +32,9 @@ store the result on each rule (its "terms validity"), for the session project or
 | TSK-03.E03 | scope | radio `filter_project` | All | no project filter: every rule of every project | — | — |
 | TSK-03.E04 | action | button `#run_button` | Run | starts the task; toast | `POST /tasks/terms_validator` body `{project}` or `{}` | task in TSK-01 |
 
-Check (phase 3): the default capture lists 32 interactive nodes: 4 page nodes (E01–E04, all matched)
+Check: 32 interactive nodes = 4 page + 28 shell.
+
+Detail (phase 3): the default capture lists 32 interactive nodes: 4 page nodes (E01–E04, all matched)
 and 28 shell nodes (SHELL-01).
 
 ## States

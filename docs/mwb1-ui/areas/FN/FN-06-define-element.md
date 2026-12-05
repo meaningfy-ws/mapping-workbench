@@ -46,7 +46,9 @@ shows how many nodes the XPath finds in the file. Meant for elements the SDK doe
 
 Load: `GET /test_data_suites/file_resources_struct_tree?project=…`, `GET /fields_registry/elements?project=…&page=0`.
 
-Check (phase 3): 44 interactive nodes: 16 page nodes (3 tabs, file select and its hidden input, Id,
+Check: 44 interactive nodes = 16 page + 28 shell.
+
+Detail (phase 3): 44 interactive nodes: 16 page nodes (3 tabs, file select and its hidden input, Id,
 Label, Absolute xPath, Parent Node input and Open button, Relative XPath, Type select and its hidden
 input, Nodes found, Save, Clear; matched to E01–E04, E06–E14) and 28 shell nodes (SHELL-01). E05 is
 not in the capture: the XML tags are clickable `span`s without a role, so neither keyboard nor

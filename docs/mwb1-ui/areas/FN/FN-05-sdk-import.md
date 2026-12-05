@@ -29,7 +29,9 @@ Back link; card "Import eForms XSD" (error alerts when the check fails, two fiel
 | FN-05.E03 | form | text input `github_repository_url` | GitHub Repository URL | optional, ≤ 1024 characters; needed only for versions not in the pool | — | — |
 | FN-05.E04 | actions | submit button | Import | 1) checks the versions; on any problem shows the alerts and the toast "Importing eForm Fields canceled."; 2) otherwise starts the import task; toast "`<task name>` successfully started." | 1) `POST /fields_registry/check_import_eforms_xsd`; 2) `POST /fields_registry/tasks/import_eforms_xsd` (not run) | stays; task in TSK |
 
-Check (phase 3): 32 interactive nodes: 4 page nodes (E01–E04) and 28 shell nodes (SHELL-01).
+Check: 32 interactive nodes = 4 page + 28 shell.
+
+Detail (phase 3): 32 interactive nodes: 4 page nodes (E01–E04) and 28 shell nodes (SHELL-01).
 
 ## How the import works (from the code)
 

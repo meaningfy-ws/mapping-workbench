@@ -131,6 +131,34 @@ Check: every requirement has a trace; every element is covered by a requirement 
 - 2026-12-05 Packaged after the fact as the OpenSpec change `mwb1-ui-inventory` in MWB2 (EPIC,
   PLAN with the remaining tasks 2.4–6.2 and checks C-1..C-4). From now on the open tasks are
   tracked there; this log keeps the detail.
+- 2026-12-05 Run 4 FINISHED 17:17-17:55: 154 056 SPARQL assertion runs, 0 errors, no `<^>`;
+  state `6b1441fe…`. **PD-6 met.** Restore point `2026-12-05-run4-success.archive.gz`, log
+  `2026-12-05-run4-backend.log`. PKG-01..07 merged (PKG-06 partial: it crashes; REQ-PKG-001..022,
+  FIND-145..160). FIND-016/030/087/134 closed with the run results. Corpus checks pass with
+  nothing excluded.
+- 2026-12-05 Run 3 (fixed code) FINISHED 16:42-17:16: transform 16 min, SHACL 3, XPath 2.5,
+  SPARQL 12, save 0.5; state `6b1438d395089bf5777028c8` (73 MB GridFS file). FIND-029 fixed.
+  PD-6 not met on one point: 2 184 of 154 056 SPARQL assertion runs (1.4 %) fail, all from
+  `PREFIX epo-con: <^>` (13 ContractModification queries × 168 files): a data cause, the project
+  lacked the `epo-con` namespace. Added `epo-con` → `http://data.europa.eu/a4g/ontology#`
+  (`6b143913b21a567491702531`, the IRI the imported queries declare). Restore point
+  `2026-12-05-run3-success.archive.gz` (taken after the namespace was added). Run 4 started 17:17,
+  the last under the PD-7 cap (runs 1, 3, 4 count). PKG reader dispatched against the run 3 state,
+  to capture run 4 in progress and afterwards.
+- 2026-12-05 Corpus checks pass (C-1..C-4, PKG excluded): grouping and citation rules decided and
+  written into the change design; combined rows split with letter suffixes on 11 pages.
+- 2026-12-05 Merged the edge pages: OTH-08..31 (gallery crashes, other auth providers blocked,
+  OAuth2 login crashes, unverified page), SHELL-09 (blank page without a Google client), empty and
+  no-project states of TDS-01, CM-01, SPQ-01, PKG-01 and SHELL-01 (empty project
+  `6b142e4e0c32e64230b72a76`, user zz-capture). FIND-135..144. Corpus checks
+  `tools/check_corpus.py` written (C-1..C-4, self-test); Check lines normalised; remaining
+  failures being fixed after the C-2(c)/C-4 rule decisions in the change design.
+- 2026-12-05 FIND-029 root cause: `AsyncGridFSStorage` keeps the API process's database, bound to
+  another event loop, so saving the package state in a worker fails. Fix (DEC-8): `init_task`
+  binds GridFS to the task's database (`task_wrapper.py`), unit test first (failed, then passed);
+  unit suite 37 passed. Run 2b (unfixed code) stopped at 16:41 in SPARQL, as it would fail at the
+  save; its orphaned pool workers held port 8000 and were killed. Run 3 (fixed code) started
+  16:42, log `…/2026-12-05-run3-backend.log`.
 - 2026-12-05 Run 2 (15:28, `epo` added, backend restarted, alone): transform, SHACL (no parse
   errors now) and XPath done; killed at 15:58 during SPARQL (119/168 files) because the session's
   background-task limit stopped the backend — an environment error of the lead, not MWB1; not

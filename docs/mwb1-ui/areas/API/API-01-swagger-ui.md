@@ -48,8 +48,19 @@ UI chrome only; one row stands for each repeated kind. Operations: see [`api/ind
 | API-01.E12 | Expanded operation | select | response content type | pick the media type of the example | — | — |
 | API-01.E13 | Expanded operation | tabs | Example Value / Schema | toggle example vs schema view of a body | — | — |
 | API-01.E14 | Schemas | button (×206) | schema name | expand the schema model | — | — |
+| API-01.E15 | Schemas | button (×15 in the default capture) | Expand all | not used in this run | — | — |
+| API-01.E16 | Schemas | button | Schemas | section heading button of the Schemas list; not used in this run | — | — |
+
+One row per kind of control, not per operation: the default capture has 87 nodes, among them 12 operation
+rows (each with a lock button and a path link), 3 tag headings and 15 schema buttons, the rows, links,
+headings and schemas each with their own text; `tools/check_corpus.py` lists API-01 as an exception to the row count.
 
 Try it out was not used: write operations must not be called on this stack.
+
+Check: 87 interactive nodes = 87 page + 0 shell.
+
+Detail: `captures/API-01.json` lists 87 nodes; Swagger UI is served by the backend, outside the
+app layout, so it has no shell nodes.
 
 ## States
 

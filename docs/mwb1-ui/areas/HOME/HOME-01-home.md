@@ -114,7 +114,9 @@ Page elements only; shell elements are in SHELL.
 
 Non-interactive: title, welcome text, Figure 1 image (`home-app.js:70`), section headings.
 
-Check (phase 3): the capture at 1600 px lists 47 interactive nodes: 19 page links (E01–E19, all
+Check: 47 interactive nodes = 19 page + 28 shell.
+
+Detail (phase 3): the capture at 1600 px lists 47 interactive nodes: 19 page links (E01–E19, all
 matched) and 28 shell nodes documented in [SHELL-01](../SHELL/SHELL-01-app-shell.md).
 
 ## States

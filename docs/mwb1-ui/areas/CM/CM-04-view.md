@@ -33,7 +33,9 @@ Meant to show one rule read-only. As built it shows only the rule id: the headin
 API calls on load: `GET /conceptual_mapping_rules/{id}` (200) plus the shell calls. The rule is
 loaded and then not displayed.
 
-Check (phase 3): 30 interactive nodes: 2 page nodes (E01, E02), 28 shell nodes.
+Check: 30 interactive nodes = 2 page + 28 shell.
+
+Detail (phase 3): 30 interactive nodes: 2 page nodes (E01, E02), 28 shell nodes.
 
 ## States
 

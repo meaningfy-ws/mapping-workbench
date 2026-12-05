@@ -52,5 +52,7 @@ just been created.
 
 ## Check
 
+Check: 34 interactive nodes = 6 page + 28 shell.
+
 Default capture: 34 interactive nodes = 6 page nodes (E01, E02, E03 as combobox + its hidden input,
 E04, E05), all matched, + 28 shell nodes (SHELL-01).

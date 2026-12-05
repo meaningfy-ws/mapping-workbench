@@ -87,5 +87,5 @@ Behaviour worth knowing, linked to findings (FIND-nnn).
 Run the backend and frontend detached (`setsid nohup … &`) or with no time limit: a processing run
 takes ~35 min, and a supervisor that stops the backend mid-run loses the run (2026-12-05, run 2).
 
-Login `admin@example.com` / `admin` (local only). Configuration: repository `.env` and
-`mapping_workbench/frontend/.env`, both ignored by git.
+Login `admin@example.com` / `admin` (local only). Configuration: `.env` at the repository root and
+`.env` in `mapping_workbench/frontend/`, both ignored by git.

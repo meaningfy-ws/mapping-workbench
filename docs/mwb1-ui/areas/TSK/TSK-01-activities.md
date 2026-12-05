@@ -43,7 +43,11 @@ progress record (actions, each with named steps and their status).
 | TSK-01.E02 | toolbar | icon button + text input | (search) "Search" | filters the loaded list (task name, times, status), client side | — | — |
 | TSK-01.E03 | toolbar | button `#refresh_button` | Refresh | reloads the list (the page does not refresh by itself) | `GET /task_manager` | — |
 | TSK-01.E04 | toolbar | button `#delete_all_button` | Delete All Tasks | **no confirmation**: removes every task of every user from the list, running ones included | `DELETE /task_manager/delete_all` (`index.js:53`) | — |
-| TSK-01.E05 | table head | sort header | Title / Created At / Start Time / Finished At / Status | sorts the loaded list; default Created At descending. "Start Time" sorts on a misspelt field and does nothing (finding) | — | — |
+| TSK-01.E05a | table head | sort header | Title | sorts the loaded list | — | — |
+| TSK-01.E05b | table head | sort header | Created At | sorts the loaded list; default sort, descending | — | — |
+| TSK-01.E05c | table head | sort header | Start Time | sorts on a misspelt field and does nothing (finding) | — | — |
+| TSK-01.E05d | table head | sort header | Finished At | sorts the loaded list | — | — |
+| TSK-01.E05e | table head | sort header | Status | sorts the loaded list | — | — |
 | TSK-01.E06 | row | icon button | (chevron) | only on tasks with an exception or warnings: expands "Message" (the exception text) and/or "Warnings" grouped by type with counts | — | `img/TSK-01-expanded.png`, `img/TSK-01-warnings.png` |
 | TSK-01.E07 | row | hover area | (status pill and step bar) | on hover, for tasks with progress: a popover listing each action and its steps, coloured by step status (green finished, orange running, red failed, grey queued) | — | `img/TSK-01-progress-popover.png` |
 | TSK-01.E08 | row | icon button `#actions-menu-button` | ⋯ | opens the row menu | — | menu |
@@ -51,7 +55,9 @@ progress record (actions, each with named steps and their status).
 | TSK-01.E10 | row menu | menu item `#delete_button` | Delete | removes the task from the list, without confirmation | `DELETE /task_manager/delete/{task_id}` | — |
 | TSK-01.E11 | pagination | select + icon buttons | rows per page; first / previous / page / next / last | client-side paging | — | — |
 
-Check (phase 3): the default capture lists 52 interactive nodes: 24 page nodes — E01, E02 (2), E03,
+Check: 52 interactive nodes = 24 page + 28 shell.
+
+Detail (phase 3): the default capture lists 52 interactive nodes: 24 page nodes — E01, E02 (2), E03,
 E04, the table scroll region (1), E05 (5 sortable headers), E06 (3 rows with a chevron), E08 (4
 rows), E11 (6) — all matched; 28 shell nodes (SHELL-01). The row menu of a finished task shows only
 Delete (`captures/TSK-01-actions.json`).
@@ -65,6 +71,7 @@ Delete (`captures/TSK-01-actions.json`).
 | warnings | `img/TSK-01-warnings.png` | the SDK import task: Warnings 1 — type "SDKs imported from remote repository (not found in the pool)", message "1.13.3 eForms SDK imported from remote" |
 | progress-popover | `img/TSK-01-progress-popover.png` | "Process Package": steps create_package_state … validate_package_sparql green, save_package_state orange; the status pill says FAILED while the popover icon is a red cross |
 | actions | `img/TSK-01-actions.png` | row menu of a finished task: Delete only |
+| running | `img/TSK-01-running.png` | run 5 in progress (19:19): status RUNNING with a step bar (1 step green, 1 orange, the rest grey); Finished At and Duration "-". The list holds this one task only: the backend was restarted before it, and the task list lives in memory, so every earlier task is gone (FIND-149). Created 19:13:56, started 19:17:24: the task waited 3.5 min in the queue with no other task running |
 
 No task was cancelled or deleted. Empty state not reachable without deleting tasks.
 

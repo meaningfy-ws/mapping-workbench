@@ -56,7 +56,9 @@ The fields behave as in CM-02 (same component); only the differences are describ
 API calls on load: `GET /conceptual_mapping_rules/{id}`, the five selector lists of CM-02, two
 `POST /ontology/check_content_terms_validity`; all 200.
 
-Check (phase 3): 63 interactive nodes: 35 page nodes, all matched (E01–E13, E15–E17, E19–E24 with
+Check: 63 interactive nodes = 35 page + 28 shell.
+
+Detail (phase 3): 63 interactive nodes: 35 page nodes, all matched (E01–E13, E15–E17, E19–E24 with
 the select/hidden-input pairs of CM-02; per-note Delete buttons appear only with a switch on) and
 28 shell nodes.
 

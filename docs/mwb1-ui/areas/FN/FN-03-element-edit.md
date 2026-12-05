@@ -33,7 +33,9 @@ Back link; header (SDK id, id chip); card "Edit Field" (same four fields as FN-0
 
 Load: `GET /fields_registry/elements/{id}`.
 
-Check (phase 3): 35 interactive nodes: 7 page nodes (E01–E07) and 28 shell nodes (SHELL-01).
+Check: 35 interactive nodes = 7 page + 28 shell.
+
+Detail (phase 3): 35 interactive nodes: 7 page nodes (E01–E07) and 28 shell nodes (SHELL-01).
 
 ## States
 

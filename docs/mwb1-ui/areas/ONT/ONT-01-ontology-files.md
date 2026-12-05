@@ -108,6 +108,8 @@ None on the Turtle itself:
 
 ## Check
 
+Check: 48 interactive nodes = 20 page + 28 shell.
+
 Default capture: 48 interactive nodes = 20 page nodes (4 tabs E01–E04, add E05, search E06, 2
 toggles E07–E08, 6 file menus E09, 6 pagination E13–E14), all matched, + 28 shell nodes (SHELL-01).
 E10 (name/icon click targets) are `div`/`p` with click handlers, not counted by the capture; E11–E12

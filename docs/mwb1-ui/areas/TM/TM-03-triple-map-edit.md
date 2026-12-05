@@ -55,7 +55,9 @@ Load: `GET /test_data_suites/file_resources_struct_tree?project=…`, `GET /gene
 `GET /test_data_suites/file_resources/{first file}/content`, `GET …/{id}/transform/history`,
 `GET /mapping_packages?project=…`.
 
-Check (phase 3): 43 interactive nodes in the default (edit tab): 15 page nodes (back link, 3 tabs,
+Check: 43 interactive nodes = 15 page + 28 shell.
+
+Detail (phase 3): 43 interactive nodes in the default (edit tab): 15 page nodes (back link, 3 tabs,
 URI, Format select and its hidden input, two package rows each with its checkbox input, Update,
 Update and Transform, Validate, Cancel; matched to E01–E07, E20–E23) and 28 shell nodes (SHELL-01).
 The code editor (E08) is a `contenteditable`, not listed; E09–E19, E24 are in the other tabs.

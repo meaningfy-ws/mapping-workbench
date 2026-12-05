@@ -38,7 +38,9 @@ Write a new SPARQL query by hand (or attach a file) and add it to the suite.
 | SPQ-06.E10 | Actions | submit button | Create | creates the query in this suite; toast "SPARQL Test File Resource Created"; navigates to the list | `POST /sparql_test_suites/{id}/file_resources` (multipart) | SPQ-05 (`?fid=<new id>`) |
 | SPQ-06.E11 | Actions | link button | Cancel | navigates to the **suite list**, not back to the resource manager (`file-resource-edit-form.js:313`) | — | SPQ-01 |
 
-Check (phase 3): 41 interactive nodes: 13 page nodes (E01–E11, plus the hidden inputs of the two
+Check: 41 interactive nodes = 13 page + 28 shell.
+
+Detail (phase 3): 41 interactive nodes: 13 page nodes (E01–E11, plus the hidden inputs of the two
 selects), all matched; 28 shell nodes. The CodeMirror editor (E08) is a contenteditable and is not
 counted by the capture.
 

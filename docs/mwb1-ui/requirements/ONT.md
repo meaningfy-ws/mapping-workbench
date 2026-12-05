@@ -14,7 +14,7 @@ and reported as a finding.
 | REQ-ONT-004 | A user shall read the content of a stored file. | ONT-01.E10, E20; `GET /ontology/ontology_files/{name}`; `pages/app/ontology-files/index.js:69` |
 | REQ-ONT-005 | A user shall find files by name (the build also matches content). | ONT-01.E06; `index.js:40` |
 | REQ-ONT-006 | A user shall remove a file from the project, after confirming. *Gap: no confirmation.* | ONT-01.E12; `files-form/item-list-card.js:21` |
-| REQ-ONT-007 | Files shall be read-only once stored: changing a file means removing it and adding the new version. | `ontology_file_beanie_repository.py:65` (update not implemented); no edit element |
+| REQ-ONT-007 | Files shall be read-only once stored: changing a file means removing it and adding the new version. | `mapping_workbench/backend/ontology_suite/adapters/ontology_file_beanie_repository.py:65` (update not implemented); no edit element |
 | REQ-ONT-008 | Adding files shall bring the project's terms and namespaces up to date (the build starts discovery after every upload). *Gap: starts even when the upload failed, without telling the user; removing a file does not remove its terms.* | ONT-01.E17; `pages/app/ontology-files/index.js:64-67`; `ontology/services/terms.py:105-125` |
 
 ## Terms
@@ -36,7 +36,7 @@ and reported as a finding.
 | REQ-ONT-021 | A user shall browse, search, sort and page the project's namespaces and open one. | ONT-06.E05–E10, ONT-09 |
 | REQ-ONT-022 | A user shall add, edit and delete a project namespace (prefix required, IRI optional). Deleting from the list shall ask for confirmation. *Gaps: no link to create (ONT-07); delete from the view (ONT-09.E05) does not confirm; the list keeps the deleted row.* | ONT-07, ONT-08, ONT-06.E11–E12, ONT-09.E04–E05; `routes.py:74-134` |
 | REQ-ONT-023 | A user shall mark a namespace as not syncable, so that discovery does not overwrite its IRI. *Gap: on create the switch starts off though the intended default is on.* | ONT-07.E04, ONT-08.E04; `ontology/services/namespaces.py:41-62`; `sections/app/ontology-namespace/edit-form.js:33` |
-| REQ-ONT-024 | The system shall give each namespace IRI one prefix for shortening terms, deterministically (the build picks one when several prefixes share an IRI). | `ontology/services/namespaces.py:101-114` (e.g. `cv`/`cpov`/`cccev` → `cccev`) |
+| REQ-ONT-024 | The system shall give each namespace IRI one prefix for shortening terms, deterministically (the build picks one when several prefixes share an IRI). | `mapping_workbench/backend/ontology/services/namespaces.py:101-114` (e.g. `cv`/`cpov`/`cccev` → `cccev`) |
 | REQ-ONT-025 | The project's namespaces shall define every prefix used by its CM rules; the user shall be told when a rule uses a prefix the project does not define. *Gap: the ePO namespace is `epo-not` (defaults) while CM rules use `epo`; nothing flags it on the namespaces screens.* | ONT-06; `default_namespaces.json:14`; report finding on `epo` |
 
 ## Custom namespaces
@@ -53,7 +53,7 @@ and reported as a finding.
 | REQ-ONT-040 | When a CM rule is created or updated, the system shall check each `prefix:local` token of its target class path and target property path: the prefix must be in the project namespaces (else a prefix.cc lookup is tried) and the expanded IRI must be a project term; the rule records per-token validity and an overall VALID/INVALID. | CM-02, CM-03; `conceptual_mapping_rule/services/api.py:54`, `:83`, `:121-141`; `ontology/services/terms.py:191-213`; `ontology/adapters/namespace_handler.py:45-57`, `:88-112` |
 | REQ-ONT-041 | A user shall re-run that check for all CM rules of the project (Terms Validator task). | TSK-03; `tasks/services/tasks.py:12-18` |
 | REQ-ONT-042 | SPARQL assertions generated from CM rules shall declare each used prefix with its project namespace IRI; an undefined prefix shall be reported, not hidden (the build writes `PREFIX p: <^>` to make the query fail). | CM-08 / TSK-02; `package_validator/services/sparql_cm_assertions.py:44-53`, `:177` |
-| REQ-ONT-043 | SHACL shapes generated from CM rules shall use the project namespaces as prefixes. | `conceptual_mapping_rule/services/cm2shacl.py:49` |
+| REQ-ONT-043 | SHACL shapes generated from CM rules shall use the project namespaces as prefixes. | `mapping_workbench/backend/conceptual_mapping_rule/services/cm2shacl.py:49` |
 
 Not required by the build (noted, not derived): downloading a file; showing which file a term comes
 from; showing where a term or prefix is used (CM rules, SPARQL); versioning ontology files.

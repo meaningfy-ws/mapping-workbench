@@ -1,4 +1,4 @@
-# Breadboard: OTH (OTH-01 … OTH-07)
+# Breadboard: OTH (OTH-01 … OTH-31)
 
 Pages not reachable from the menu. Places are screens; affordances in `[brackets]`; `→` is a
 connection.
@@ -12,6 +12,12 @@ connection.
 | OTH-05 `/app/fluree` | no (no Fluree server) | "No Data !" | nothing |
 | OTH-06 `/app/fluree-crypt` | no (no Fluree server) | "No Data !" | nothing |
 | OTH-07 `/app/fluree-crypt/index2` | no; blank, side effects on render | empty | nothing |
+| OTH-08 … OTH-20 `/components/**` | no; React child error (`getLayout`) | Next.js error overlay | nothing (gallery-internal links only) |
+| OTH-21 … OTH-25 `/auth/amplify/*` | no; issuer mismatch | "400: Issuer mismatch, currently using JWT" | nothing |
+| OTH-26, OTH-27 `/auth/auth0/*` | no; issuer mismatch | same | nothing (Auth0 issuer inactive) |
+| OTH-28, OTH-29 `/auth/firebase/*` | no; issuer mismatch | same | nothing |
+| OTH-30 `/auth/oauth2/login` | no; `useSession` without `SessionProvider` | Next.js error overlay | nothing |
+| OTH-31 `/auth/unverified` | **works** | "account is being verified" message | sign-in of an unverified user (SHELL-02, SHELL-09) |
 
 ## Connections
 
@@ -23,6 +29,9 @@ connection.
 - OTH-05 [Set Access] / [Add item] → OTH-05 (Fluree calls fail)
 - OTH-06 [Refresh] / [Add item] / [Create DB] → OTH-06 (Fluree calls fail)
 - OTH-07: no affordance
+- OTH-08 … OTH-30: no reachable affordance (crash or guard error); only the floating settings/help
+- SHELL-02 [Log in] (unverified user) → OTH-31; SHELL-09 (unverified user) → OTH-31
+- OTH-31 [Back to Home] → `/` → SHELL-02 (signed out)
 
 ```mermaid
 flowchart LR
@@ -34,4 +43,8 @@ flowchart LR
   O3 -->|Cancel| O2
   URL((URL only)) --> O4[OTH-04 Fields tree] & O5[OTH-05 Fluree] & O6[OTH-06 Fluree Crypt] & O7[OTH-07 index2]
   O4 -->|App| HOME[HOME-01]
+  URL --> O8[OTH-08..20 components broken] & O21[OTH-21..29 auth templates blocked] & O30[OTH-30 oauth2 broken]
+  S2[SHELL-02 Login] -->|unverified user| O31[OTH-31 Unverified]
+  S9[SHELL-09 Google callback] -->|unverified user| O31
+  O31 -->|Back to Home| S2
 ```

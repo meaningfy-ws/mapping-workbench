@@ -31,4 +31,6 @@ Meant to show one file; as built it loads the collection (`useItem(sectionApi, i
 |---|---|---|
 | default | `img/VMR-08.png` | route of file `zz-capture-values.csv`, page shows "ZZ capture VMR collection"; only `GET /resource_collections/{id}` |
 
-Check: the default capture lists 32 interactive nodes: 4 page nodes (E01–E04) and 28 shell nodes.
+Check: 32 interactive nodes = 4 page + 28 shell.
+
+Detail: the default capture lists 32 interactive nodes: 4 page nodes (E01–E04) and 28 shell nodes.

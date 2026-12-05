@@ -33,7 +33,9 @@ leaves a dot icon.
 Load: `GET /fields_registry/elements_tree?project=…` (`tree-view.js:25`; `wcm` false, i.e. all
 elements, not only those used by CM rules).
 
-Check (phase 3): 32 interactive nodes: 4 page nodes (3 tabs, the one visible tree item; matched to
+Check: 32 interactive nodes = 4 page + 28 shell.
+
+Detail (phase 3): 32 interactive nodes: 4 page nodes (3 tabs, the one visible tree item; matched to
 E01–E04) and 28 shell nodes (SHELL-01). More tree items (E04) appear as nodes are expanded.
 
 ## States

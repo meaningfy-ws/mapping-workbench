@@ -27,7 +27,9 @@ uses Fluree.
 | OTH-05.E01 | header | button | Set Access | transacts an access policy in Fluree | Fluree `localhost:58090` (fails) | — |
 | OTH-05.E02 | header | button | Add item | opens a drawer: Secret, Submit | Fluree (fails) | drawer (not captured) |
 
-Check (phase 3): 30 interactive nodes: 2 page nodes (E01, E02) and 28 shell nodes.
+Check: 30 interactive nodes = 2 page + 28 shell.
+
+Detail (phase 3): 30 interactive nodes: 2 page nodes (E01, E02) and 28 shell nodes.
 
 ## States
 

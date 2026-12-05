@@ -38,7 +38,9 @@ As FN-06, without the Type select; no tab is highlighted.
 | FN-07.E12 | actions | submit button | Save | saves without `element_type`, so the backend default **field** applies even for a node (`index.js:141`) | `POST /fields_registry/elements?project_id=…` (not run) | FN-07 |
 | FN-07.E13 | actions | button | Clear | resets the form | — | — |
 
-Check (phase 3): 42 interactive nodes: 14 page nodes (3 tabs, file select and its hidden input,
+Check: 42 interactive nodes = 14 page + 28 shell.
+
+Detail (phase 3): 42 interactive nodes: 14 page nodes (3 tabs, file select and its hidden input,
 Id, Label, Absolute xPath, Parent Node input and Open, Relative XPath, Nodes found, Save, Clear;
 matched to E01–E04, E06–E13) and 28 shell nodes (SHELL-01). E05 is not captured (spans without role).
 

@@ -35,7 +35,9 @@ message); action card.
 | TM-02.E08 | actions | button | Validate | shown for TTL: parses the content in the browser (`utils/turtle-validator`) and shows "TTL file is valid." or the parse error under the editor | — | — |
 | TM-02.E09 | actions | link button | Cancel | navigate (to `paths.app.specific_triple_map_fragments.index`, the same route) | — | TM-01 |
 
-Check (phase 3): 39 interactive nodes: 11 page nodes (back link, URI, Format select and its hidden
+Check: 39 interactive nodes = 11 page + 28 shell.
+
+Detail (phase 3): 39 interactive nodes: 11 page nodes (back link, URI, Format select and its hidden
 input, two package rows each with its checkbox input, Create, Validate, Cancel; matched to E01–E05,
 E07–E09) and 28 shell nodes (SHELL-01). The CodeMirror editor (E06) is a `contenteditable` and is
 not listed by the capture.

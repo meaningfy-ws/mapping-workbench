@@ -23,7 +23,7 @@ the Swagger UI).
 | [SHELL-06](areas/SHELL/SHELL-04-error-pages.md) | `/424` | `424.js` | url | documented |
 | [SHELL-07](areas/SHELL/SHELL-04-error-pages.md) | `/500` | `500.js` | url | documented |
 | [SHELL-08](areas/SHELL/SHELL-04-error-pages.md) | `/under-construction` | `under-construction.js` | url | documented |
-| SHELL-09 | `/auth/callback/google` | `auth/callback/google/index.js` | auth | todo (needs Google client) |
+| [SHELL-09](areas/SHELL/SHELL-09-google-callback.md) | `/auth/callback/google` | `auth/callback/google/index.js` | auth | documented (no Google client: blank page, FIND-138) |
 | API-01 | Swagger UI `http://localhost:8000/api/v1/docs` | backend | url | documented (224 operations, 28 tags; [api/index.md](api/index.md), REQ-API-001..090) |
 
 ## PRJ Projects
@@ -144,13 +144,13 @@ the Swagger UI).
 
 | id | route | source | reach | status |
 |---|---|---|---|---|
-| PKG-01 | `/app/mapping-packages` | `app/mapping-packages/index.js` | menu | todo |
-| PKG-02 | `/app/mapping-packages/create` | `app/mapping-packages/create.js` | link | todo |
-| PKG-03 | `/app/mapping-packages/[id]/edit` | `app/mapping-packages/[id]/edit.js` | link | todo |
-| PKG-04 | `/app/mapping-packages/[id]/view` | `app/mapping-packages/[id]/view.js` | link | todo |
-| PKG-05 | `/app/mapping-packages/import` | `app/mapping-packages/import.js` | link | todo |
-| PKG-06 | `/app/mapping-packages/[id]/states` | `app/mapping-packages/[id]/states/index.js` | link | todo |
-| PKG-07 | `/app/mapping-packages/[id]/states/[sid]/view` | `app/mapping-packages/[id]/states/[sid]/view.js` | link | todo (after processing) |
+| [PKG-01](areas/PKG/PKG-01-mapping-packages.md) | `/app/mapping-packages` | `app/mapping-packages/index.js` | menu | documented |
+| [PKG-02](areas/PKG/PKG-02-mapping-package-create.md) | `/app/mapping-packages/create` | `app/mapping-packages/create.js` | link | documented |
+| [PKG-03](areas/PKG/PKG-03-mapping-package-edit.md) | `/app/mapping-packages/[id]/edit` | `app/mapping-packages/[id]/edit.js` | link | documented |
+| [PKG-04](areas/PKG/PKG-04-mapping-package-view.md) | `/app/mapping-packages/[id]/view` | `app/mapping-packages/[id]/view.js` | link | documented |
+| [PKG-05](areas/PKG/PKG-05-mapping-package-import.md) | `/app/mapping-packages/import` | `app/mapping-packages/import.js` | link | documented (upload described from the code) |
+| [PKG-06](areas/PKG/PKG-06-mapping-package-states.md) | `/app/mapping-packages/[id]/states` | `app/mapping-packages/[id]/states/index.js` | link | partial (crashes, FIND-145; states listed via PKG-04) |
+| [PKG-07](areas/PKG/PKG-07-mapping-package-state-view.md) | `/app/mapping-packages/[id]/states/[sid]/view` | `app/mapping-packages/[id]/states/[sid]/view.js` | link | documented (runs 3 and 4) |
 
 ## TSK Process monitor (tasks)
 
@@ -183,30 +183,30 @@ the Swagger UI).
 | [OTH-05](areas/OTH/OTH-05-fluree.md) | `/app/fluree` | `app/fluree/index.js` | url | documented (experiment, no backend) |
 | [OTH-06](areas/OTH/OTH-06-fluree-crypt.md) | `/app/fluree-crypt` | `app/fluree-crypt/index.js` | url | documented (experiment, no backend) |
 | [OTH-07](areas/OTH/OTH-07-fluree-crypt-index2.md) | `/app/fluree-crypt/index2` | `app/fluree-crypt/index2.js` | url | documented (experiment, no backend) |
-| OTH-08 | `/components` | `components/index.js` | url | todo |
-| OTH-09 | `/components/buttons` | `components/buttons.js` | url | todo |
-| OTH-10 | `/components/charts` | `components/charts.js` | url | todo |
-| OTH-11 | `/components/colors` | `components/colors.js` | url | todo |
-| OTH-12 | `/components/data-display/detail-lists` | `components/data-display/detail-lists.js` | url | todo |
-| OTH-13 | `/components/data-display/quick-stats` | `components/data-display/quick-stats.js` | url | todo |
-| OTH-14 | `/components/data-display/tables` | `components/data-display/tables.js` | url | todo |
-| OTH-15 | `/components/forms` | `components/forms.js` | url | todo |
-| OTH-16 | `/components/inputs` | `components/inputs.js` | url | todo |
-| OTH-17 | `/components/lists/grid-lists` | `components/lists/grid-lists.js` | url | todo |
-| OTH-18 | `/components/lists/grouped-lists` | `components/lists/grouped-lists.js` | url | todo |
-| OTH-19 | `/components/modals` | `components/modals.js` | url | todo |
-| OTH-20 | `/components/typography` | `components/typography.js` | url | todo |
-| OTH-21 | `/auth/amplify/login` | `auth/amplify/login.js` | url | todo |
-| OTH-22 | `/auth/amplify/register` | `auth/amplify/register.js` | url | todo |
-| OTH-23 | `/auth/amplify/confirm-register` | `auth/amplify/confirm-register.js` | url | todo |
-| OTH-24 | `/auth/amplify/forgot-password` | `auth/amplify/forgot-password.js` | url | todo |
-| OTH-25 | `/auth/amplify/reset-password` | `auth/amplify/reset-password.js` | url | todo |
-| OTH-26 | `/auth/auth0/login` | `auth/auth0/login.js` | url | todo |
-| OTH-27 | `/auth/auth0/callback` | `auth/auth0/callback.js` | url | todo |
-| OTH-28 | `/auth/firebase/login` | `auth/firebase/login.js` | url | todo |
-| OTH-29 | `/auth/firebase/register` | `auth/firebase/register.js` | url | todo |
-| OTH-30 | `/auth/oauth2/login` | `auth/oauth2/login.js` | url | todo |
-| OTH-31 | `/auth/unverified` | `auth/unverified.js` | url | todo |
+| [OTH-08](areas/OTH/OTH-08-20-component-gallery.md) | `/components` | `components/index.js` | url | documented (crashes, FIND-135) |
+| [OTH-09](areas/OTH/OTH-08-20-component-gallery.md) | `/components/buttons` | `components/buttons.js` | url | documented (crashes, FIND-135) |
+| [OTH-10](areas/OTH/OTH-08-20-component-gallery.md) | `/components/charts` | `components/charts.js` | url | documented (crashes, FIND-135) |
+| [OTH-11](areas/OTH/OTH-08-20-component-gallery.md) | `/components/colors` | `components/colors.js` | url | documented (crashes, FIND-135) |
+| [OTH-12](areas/OTH/OTH-08-20-component-gallery.md) | `/components/data-display/detail-lists` | `components/data-display/detail-lists.js` | url | documented (crashes, FIND-135) |
+| [OTH-13](areas/OTH/OTH-08-20-component-gallery.md) | `/components/data-display/quick-stats` | `components/data-display/quick-stats.js` | url | documented (crashes, FIND-135) |
+| [OTH-14](areas/OTH/OTH-08-20-component-gallery.md) | `/components/data-display/tables` | `components/data-display/tables.js` | url | documented (crashes, FIND-135) |
+| [OTH-15](areas/OTH/OTH-08-20-component-gallery.md) | `/components/forms` | `components/forms.js` | url | documented (crashes, FIND-135) |
+| [OTH-16](areas/OTH/OTH-08-20-component-gallery.md) | `/components/inputs` | `components/inputs.js` | url | documented (crashes, FIND-135) |
+| [OTH-17](areas/OTH/OTH-08-20-component-gallery.md) | `/components/lists/grid-lists` | `components/lists/grid-lists.js` | url | documented (crashes, FIND-135) |
+| [OTH-18](areas/OTH/OTH-08-20-component-gallery.md) | `/components/lists/grouped-lists` | `components/lists/grouped-lists.js` | url | documented (crashes, FIND-135) |
+| [OTH-19](areas/OTH/OTH-08-20-component-gallery.md) | `/components/modals` | `components/modals.js` | url | documented (crashes, FIND-135) |
+| [OTH-20](areas/OTH/OTH-08-20-component-gallery.md) | `/components/typography` | `components/typography.js` | url | documented (crashes, FIND-135) |
+| [OTH-21](areas/OTH/OTH-21-25-amplify-auth.md) | `/auth/amplify/login` | `auth/amplify/login.js` | url | documented (issuer mismatch, FIND-136) |
+| [OTH-22](areas/OTH/OTH-21-25-amplify-auth.md) | `/auth/amplify/register` | `auth/amplify/register.js` | url | documented (issuer mismatch, FIND-136) |
+| [OTH-23](areas/OTH/OTH-21-25-amplify-auth.md) | `/auth/amplify/confirm-register` | `auth/amplify/confirm-register.js` | url | documented (issuer mismatch, FIND-136) |
+| [OTH-24](areas/OTH/OTH-21-25-amplify-auth.md) | `/auth/amplify/forgot-password` | `auth/amplify/forgot-password.js` | url | documented (issuer mismatch, FIND-136) |
+| [OTH-25](areas/OTH/OTH-21-25-amplify-auth.md) | `/auth/amplify/reset-password` | `auth/amplify/reset-password.js` | url | documented (issuer mismatch, FIND-136) |
+| [OTH-26](areas/OTH/OTH-26-27-auth0.md) | `/auth/auth0/login` | `auth/auth0/login.js` | url | documented (issuer mismatch, FIND-136) |
+| [OTH-27](areas/OTH/OTH-26-27-auth0.md) | `/auth/auth0/callback` | `auth/auth0/callback.js` | url | documented (issuer mismatch, FIND-136) |
+| [OTH-28](areas/OTH/OTH-28-29-firebase.md) | `/auth/firebase/login` | `auth/firebase/login.js` | url | documented (issuer mismatch, FIND-136) |
+| [OTH-29](areas/OTH/OTH-28-29-firebase.md) | `/auth/firebase/register` | `auth/firebase/register.js` | url | documented (issuer mismatch, FIND-136) |
+| [OTH-30](areas/OTH/OTH-30-oauth2-login.md) | `/auth/oauth2/login` | `auth/oauth2/login.js` | url | documented (crashes, FIND-137) |
+| [OTH-31](areas/OTH/OTH-31-unverified.md) | `/auth/unverified` | `auth/unverified.js` | url | documented |
 
 Count: HOME 2 files, SHELL 8 files (SHELL-01 is the layout, not a page file), PRJ 4, TDS 9,
 ONT 12, FN 8, CM 8, TM 4, VMR 8, SPQ 8, SHC 8, PKG 7, TSK 4, ADM 6, OTH 31 → 127 files. ✔

@@ -26,7 +26,9 @@ Change a SHACL suite's title and description, or open its shape files.
 | SHC-03.E05 | Actions | button | Resources | navigate | — | SHC-05 |
 | SHC-03.E06 | Actions | link button | Cancel | navigate | — | SHC-01 |
 
-Check (phase 3): 34 interactive nodes: 6 page nodes, all matched; 28 shell nodes.
+Check: 34 interactive nodes = 6 page + 28 shell.
+
+Detail (phase 3): 34 interactive nodes: 6 page nodes, all matched; 28 shell nodes.
 
 ## States
 

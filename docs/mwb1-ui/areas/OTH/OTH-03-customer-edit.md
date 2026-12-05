@@ -20,9 +20,22 @@ half a second and stores nothing. Same page as ADM-03.
 
 | id | maps to | note |
 |---|---|---|
-| OTH-03.E01–E08 | ADM-03.E01–E08 | identical, including the fake save |
+| OTH-03.E01 | ADM-03.E01 | identical |
+| OTH-03.E02 | ADM-03.E02 | identical |
+| OTH-03.E03 | ADM-03.E03 | identical |
+| OTH-03.E04a | ADM-03.E04a | identical |
+| OTH-03.E04b | ADM-03.E04b | identical |
+| OTH-03.E04c | ADM-03.E04c | identical |
+| OTH-03.E04d | ADM-03.E04d | identical |
+| OTH-03.E05 | ADM-03.E05 | identical |
+| OTH-03.E06a | ADM-03.E06a | identical |
+| OTH-03.E06b | ADM-03.E06b | identical |
+| OTH-03.E07 | ADM-03.E07 | identical |
+| OTH-03.E08 | ADM-03.E08 | identical, including the fake save |
 
-Check (phase 3): 40 interactive nodes: 12 page nodes (as ADM-03, all matched) and 28 shell nodes.
+Check: 40 interactive nodes = 12 page + 28 shell.
+
+Detail (phase 3): 40 interactive nodes: 12 page nodes (as ADM-03, all matched) and 28 shell nodes.
 
 ## States
 

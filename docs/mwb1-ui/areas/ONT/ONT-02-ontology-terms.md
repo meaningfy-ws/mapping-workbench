@@ -96,6 +96,8 @@ paginated in the browser).
 
 ## Check
 
+Check: 60 interactive nodes = 32 page + 28 shell.
+
 Default capture: 60 interactive nodes = 32 page nodes (4 tabs E01–E04, search button E05, input
 E06, Filter E07, Discover E08, scroll region E14, 2 sort headers E09–E10, 10 chevrons E11, 11
 pagination E12–E13), all matched, + 28 shell nodes (SHELL-01).

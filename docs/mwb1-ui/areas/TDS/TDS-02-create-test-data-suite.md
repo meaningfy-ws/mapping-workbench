@@ -48,5 +48,7 @@ list; action card with Create and Cancel.
 - The packages section shows only on create; package membership is later changed only with the
   bulk "To Packages" on TDS-01.
 
-Check: the default capture lists 37 interactive nodes: 9 page nodes (back link, title, description,
+Check: 37 interactive nodes = 9 page + 28 shell.
+
+Detail: the default capture lists 37 interactive nodes: 9 page nodes (back link, title, description,
 2 checkbox labels + 2 checkboxes, Create, Cancel — matched to E01–E07) and 28 shell nodes (SHELL-01).

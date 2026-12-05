@@ -37,7 +37,9 @@ Read and change one query: its metadata and its SPARQL text.
 | SPQ-07.E10 | Actions | submit button | Update | saves, toast "SPARQL Test File Resource Updated", then a **full page reload** (`file-resource-edit-form.js:106`) | `PATCH /sparql_test_suites/file_resources/{fid}` (multipart) | SPQ-07 |
 | SPQ-07.E11 | Actions | link button | Cancel | navigates to the suite list, not to SPQ-05 | — | SPQ-01 |
 
-Check (phase 3): 41 interactive nodes: 13 page nodes (E01–E11 plus two hidden select inputs), all
+Check: 41 interactive nodes = 13 page + 28 shell.
+
+Detail (phase 3): 41 interactive nodes: 13 page nodes (E01–E11 plus two hidden select inputs), all
 matched; 28 shell nodes. The editor (E08) is not counted by the capture.
 
 ## States

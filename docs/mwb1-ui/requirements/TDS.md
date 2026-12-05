@@ -24,7 +24,7 @@ the requirement states the intent and the finding is in the area report.
 | REQ-TDS-016 | The system shall let a user delete a single file from a suite (with confirmation). | TDS-05.E12 (no confirmation, FIND); TDS-01.E20; `sections/app/file-manager/item-list-card.js:31` |
 | REQ-TDS-017 | The system shall let a user start a background task that transforms all test data of the project, and report that the task started. | TDS-09.E03; `pages/app/test-data-suites/tasks/transform-test-data.js:34`; `routes.py:311` |
 | REQ-TDS-018 | Other screens (package state, validation reports) shall be able to link directly to a test data file's page. | TDS-07 "Reached from"; `sections/app/mapping-package/state/file-list.js:81`, `sections/app/xpath-validation-report/xpath-elements.js:95` |
-| REQ-TDS-019 | Test data suites and files shall belong to the session project; every list and write is scoped to it. | `api/test-data-suites/index.js:37` (`isProjectResource`); `file-collection-edit-form.js:89`, `file-resource-edit-form.js:86` |
+| REQ-TDS-019 | Test data suites and files shall belong to the session project; every list and write is scoped to it. | `mapping_workbench/frontend/src/api/test-data-suites/index.js:37` (`isProjectResource`); `file-collection-edit-form.js:89`, `file-resource-edit-form.js:86` |
 
 Not derived (built but not a requirement): TDS-08 file view (shows the suite; dead), Copy Link
 (no-op), "View" of a suite (shows only title and description).

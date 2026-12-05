@@ -46,7 +46,9 @@ generated queries are not linked back to the rules' `sparql_assertions`.
 
 API calls on load: shell only.
 
-Check (phase 3): 32 interactive nodes: 4 page nodes (E01–E04), 28 shell nodes.
+Check: 32 interactive nodes = 4 page + 28 shell.
+
+Detail (phase 3): 32 interactive nodes: 4 page nodes (E01–E04), 28 shell nodes.
 
 ## States
 

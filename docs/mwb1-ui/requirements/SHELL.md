@@ -15,7 +15,7 @@ Derived from SHELL-01 … SHELL-08 as built.
 | REQ-SHELL-009 | Display preferences (primary colour, light/dark, navigation colour, vertical/horizontal layout, compact/wide content, contrast, text direction) shall be settable and reset by the user and stored on the server per user. | SHELL-01.E33–E42 |
 | REQ-SHELL-010 | The user shall be able to choose the interface language (English, German, Spanish) and the time zone used to display times. | SHELL-01.E31, E32 (FIND-012, FIND-013 on how far this works) |
 | REQ-SHELL-011 | The layout shall adapt to the window: a permanent icon rail from 1500 px, a drawer below. | SHELL-01 layouts; `vertical-layout.js:47@6cb1672c` |
-| REQ-SHELL-012 | The application shall show its version. | SHELL-01 version label; `GET /app/settings` |
+| REQ-SHELL-012 | The application shall show its version. | SHELL-01 version label; `GET /app/settings` (API-UNTAGGED-02) |
 | REQ-SHELL-013 | Help shall be available from every page through an external help-desk widget. | SHELL-01.E43; `pages/_document.js:90@6cb1672c` |
 | REQ-SHELL-014 | Unknown routes and error conditions shall show a page with a way back home. | SHELL-04 … SHELL-08 |
 

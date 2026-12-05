@@ -60,7 +60,9 @@ imports and indentation.
 | SPQ-05.E14 | Pagination | select | rows per page (25) | page size, refetches | `GET …/file_resources?page=&limit=` | — |
 | SPQ-05.E15 | Pagination | buttons | first / previous / 1…5 … 37 / next / last | page through 917 queries (37 pages) | same | — |
 
-Check (phase 3): 70 interactive nodes: 42 page nodes — E01–E06 (6), 25 card "⋮" buttons (E08),
+Check: 70 interactive nodes = 42 page + 28 shell.
+
+Detail (phase 3): 70 interactive nodes: 42 page nodes — E01–E06 (6), 25 card "⋮" buttons (E08),
 E14 (1), E15 (10) — all matched; 28 shell nodes. The card titles and icons (E07) are not in the
 capture: they are `<p>`/`<div>` with click handlers.
 

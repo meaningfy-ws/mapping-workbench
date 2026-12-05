@@ -28,6 +28,11 @@ Self-registration of a new user account.
 | SHELL-03.E08 | top | link | (logo) | navigate home | — | `/` |
 | SHELL-03.E09 | floating | button / iframe | settings, help | as on SHELL-02 | — | — |
 
+Check: 10 interactive nodes = 10 page + 0 shell.
+
+Detail: `captures/SHELL-03.json` lists 10 nodes: E01–E08 and the two floating nodes of E09; the
+page is outside the app layout (logged out), so it has no shell nodes.
+
 ## States
 
 | State | Image | Notes |

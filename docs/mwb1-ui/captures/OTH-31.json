@@ -1,0 +1,72 @@
+{
+ "id": "OTH-31",
+ "state": null,
+ "route": "/auth/unverified",
+ "final_url": "/auth/unverified",
+ "title": "Error: Verification Required | Mapping Workbench",
+ "steps": [],
+ "width": 1600,
+ "elements": [
+  {
+   "tag": "a",
+   "role": null,
+   "type": null,
+   "text": "Back to Home",
+   "aria": null,
+   "name": null,
+   "href": "/",
+   "title": null,
+   "disabled": false,
+   "x": 737,
+   "y": 726,
+   "w": 125,
+   "h": 43
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "type": "button",
+   "text": "",
+   "aria": null,
+   "name": null,
+   "href": null,
+   "title": null,
+   "disabled": false,
+   "x": 1524,
+   "y": 768,
+   "w": 44,
+   "h": 44
+  },
+  {
+   "tag": "iframe",
+   "role": "application",
+   "type": null,
+   "text": "",
+   "aria": "JSD widget",
+   "name": "JSD widget",
+   "href": null,
+   "title": "JSD widget",
+   "disabled": false,
+   "x": 8,
+   "y": 825,
+   "w": 11,
+   "h": 10
+  }
+ ],
+ "api_calls": [],
+ "console": [
+  {
+   "type": "error",
+   "text": "Failed to load resource: net::ERR_NETWORK_CHANGED"
+  },
+  {
+   "type": "error",
+   "text": "Failed to load resource: net::ERR_NETWORK_CHANGED"
+  },
+  {
+   "type": "error",
+   "text": "Failed to load resource: net::ERR_NETWORK_CHANGED"
+  }
+ ],
+ "page_errors": []
+}

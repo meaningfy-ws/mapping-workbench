@@ -42,5 +42,7 @@ title and description); Edit, Delete.
 - Dead and dangerous: unreachable from the UI, shows the wrong record, and its Delete removes the
   parent suite with all its files. The VMR copy (VMR-08) is the same.
 
-Check: the default capture lists 32 interactive nodes: 4 page nodes (E01–E04, all matched) and 28
+Check: 32 interactive nodes = 4 page + 28 shell.
+
+Detail: the default capture lists 32 interactive nodes: 4 page nodes (E01–E04, all matched) and 28
 shell nodes (SHELL-01).

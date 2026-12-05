@@ -33,11 +33,11 @@ backend paths to `mapping_workbench/backend/`, all `@6cb1672c`. Defects found wh
 
 | id | requirement | trace |
 |---|---|---|
-| REQ-CM-020 | A user shall be able to create a rule with all its attributes in one form; only the structural element is mandatory. | CM-02; `edit-form.js:222`; POST `/conceptual_mapping_rules` |
+| REQ-CM-020 | A user shall be able to create a rule with all its attributes in one form; only the structural element is mandatory. | CM-02; `edit-form.js:222`; POST `/conceptual_mapping_rules` (API-CONCEPTUAL-MAPPING-RULES-02) |
 | REQ-CM-021 | A user shall be able to create or edit a rule in a quick drawer next to the rule table, where structural element, class path and property path are mandatory. | CM-05.E07/E17/E23–E33; `develop/add-edit-drawer.js:74` |
 | REQ-CM-022 | A user shall be able to compose the target paths by picking ontology terms in sequence (class, property, class or datatype, …), the system writing the class path and the `?this … ?value` property path. | CM-05.E24–E28; `develop/ontology_fragment_editor.js:18`, `add-edit-drawer.js:101` |
 | REQ-CM-023 | While typing a path, the system shall suggest prefixed ontology terms matching the last word (≥ 3 characters). | CM-02.E05/E06; `edit-form.js:313`; GET `/ontology/prefixed_terms` |
-| REQ-CM-024 | A user shall be able to edit any attribute of an existing rule, and delete notes from it. | CM-03; `edit-form.js:250`, `:304`; PATCH `/conceptual_mapping_rules/{id}` |
+| REQ-CM-024 | A user shall be able to edit any attribute of an existing rule, and delete notes from it. | CM-03; `edit-form.js:250`, `:304`; PATCH `/conceptual_mapping_rules/{id}` (API-CONCEPTUAL-MAPPING-RULES-03) |
 | REQ-CM-025 | A user shall be able to clone a rule into a new rule and continue editing the copy. | CM-03.E23; `edit-form.js:290`; POST `/conceptual_mapping_rules/{id}/clone` |
 | REQ-CM-026 | A user shall be able to delete a rule after confirming; its derived CM group is deleted with it. | CM-01.E23/E40, CM-05.E18/E20; `services/api.py:116` |
 | REQ-CM-027 | A user shall be able to change a rule's triple map fragment, packages and SPARQL assertions directly from the list, and optionally edit the fragment's RML content there. | CM-01.E16/E18/E19/E30–E38; `list-table.js:142`, `:397`, `:507` |
@@ -64,7 +64,7 @@ backend paths to `mapping_workbench/backend/`, all `@6cb1672c`. Defects found wh
 
 | id | rule | trace |
 |---|---|---|
-| REQ-CM-050 | Every CM list and form is scoped to the session project; rules, elements, fragments, packages, terms and SPARQL resources come from that project only. | `api/conceptual-mapping-rules/index.js:32` (`isProjectResource`), `api/section/index.js:61` |
+| REQ-CM-050 | Every CM list and form is scoped to the session project; rules, elements, fragments, packages, terms and SPARQL resources come from that project only. | `mapping_workbench/frontend/src/api/conceptual-mapping-rules/index.js:32` (`isProjectResource`), `api/section/index.js:61` |
 | REQ-CM-051 | Creating rules requires the project's fields registry (structural elements); term checking and the fragment editor require the project's ontology terms; the RML and SPARQL links require generic triple map fragments and CM-assertion SPARQL resources. | CM-02 load calls; CM-05 load calls |
 | REQ-CM-052 | Rules belong to mapping packages through `refers_to_mapping_package_ids`; a new rule can be put in the default package. | CM-02.E10/E11 (`withDefaultPackage`), CM-05.E32 |
 

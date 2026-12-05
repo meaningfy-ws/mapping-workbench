@@ -51,7 +51,9 @@ API calls on load: `GET /conceptual_mapping_rules` (all), `GET /conceptual_mappi
 Parent ID and XPath; 31 calls, all 200. The console fills with 75 MUI warnings
 ("out-of-range value `null` for the select (name="status")" for every card of an imported rule).
 
-Check (phase 3): 164 interactive nodes: 136 page nodes, all matched (E01–E03; E04 input + open
+Check: 164 interactive nodes = 136 page + 28 shell.
+
+Detail (phase 3): 164 interactive nodes: 136 page nodes, all matched (E01–E03; E04 input + open
 button; E05 select + input; 4 × E06; 25 cards × (E07 select + its input, E08, E09, E10)) and 28 shell
 nodes.
 

@@ -40,5 +40,7 @@ Test Data"; Run button. No options, no description, no result area.
 - The page gives no scope (all suites, all files, which package?) and no link to the task's progress.
 - Duplicate of the generic task page under `/app/tasks/…`; this one is orphaned.
 
-Check: the default capture lists 31 interactive nodes: 3 page nodes (E01–E03, all matched) and 28
+Check: 31 interactive nodes = 3 page + 28 shell.
+
+Detail: the default capture lists 31 interactive nodes: 3 page nodes (E01–E03, all matched) and 28
 shell nodes (SHELL-01).

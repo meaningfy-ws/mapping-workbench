@@ -26,7 +26,9 @@ so the page shows "No Data !" and the console logs `Failed to fetch`.
 | OTH-06.E02 | header | button | Add item | drawer: Id*, Type*, Description, Submit | Fluree (fails) | drawer (not captured) |
 | OTH-06.E03 | header | button | Create DB | creates ledger `authority/test`, transacts a schema and seed data | Fluree (fails) | — |
 
-Check (phase 3): 31 interactive nodes: 3 page nodes (E01–E03) and 28 shell nodes.
+Check: 31 interactive nodes = 3 page + 28 shell.
+
+Detail (phase 3): 31 interactive nodes: 3 page nodes (E01–E03) and 28 shell nodes.
 
 ## States
 

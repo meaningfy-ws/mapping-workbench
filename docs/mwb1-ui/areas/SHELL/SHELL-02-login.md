@@ -33,6 +33,11 @@ settings buttons.
 | SHELL-02.E08 | floating | button | (settings) | App Settings drawer (as SHELL-01.E33) | — | drawer |
 | SHELL-02.E09 | floating | iframe | (help "?") | help-desk widget | external | — |
 
+Check: 9 interactive nodes = 9 page + 0 shell.
+
+Detail: `captures/SHELL-02.json` lists 9 nodes, one per row above; the page is outside the app
+layout (logged out), so it has no shell nodes.
+
 ## States
 
 | State | Image | What it shows |

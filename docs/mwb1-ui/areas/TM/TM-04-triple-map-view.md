@@ -29,7 +29,9 @@ grid.
 
 Load: `GET /generic_triple_map_fragments/{id}` (200).
 
-Check (phase 3): 30 interactive nodes: 2 page nodes (E01, E02) and 28 shell nodes (SHELL-01).
+Check: 30 interactive nodes = 2 page + 28 shell.
+
+Detail (phase 3): 30 interactive nodes: 2 page nodes (E01, E02) and 28 shell nodes (SHELL-01).
 
 ## States
 

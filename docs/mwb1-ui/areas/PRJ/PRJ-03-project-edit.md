@@ -32,14 +32,21 @@ project. This is the "Project Setup" page of the session project.
 | PRJ-03.E02 | project | text input `title` | Title * | required, ≤ 255 | — | — |
 | PRJ-03.E03 | project | textarea `description` | Description | ≤ 2048 | — | — |
 | PRJ-03.E04 | project | text input `version` | Version | ≤ 255 | — | — |
-| PRJ-03.E05–E08 | target ontology | text inputs | Title, Description, Version, URI | as PRJ-02.E05–E08 | — | — |
-| PRJ-03.E09–E11 | source schema | text inputs | Title, Description, Version | as PRJ-02.E09–E11 | — | — |
+| PRJ-03.E05 | target ontology | text input | Title | as PRJ-02.E05 | — | — |
+| PRJ-03.E06 | target ontology | textarea | Description | as PRJ-02.E06 | — | — |
+| PRJ-03.E07 | target ontology | text input | Version | as PRJ-02.E07 | — | — |
+| PRJ-03.E08 | target ontology | text input | URI | as PRJ-02.E08 | — | — |
+| PRJ-03.E09 | source schema | text input | Title | as PRJ-02.E09 | — | — |
+| PRJ-03.E10 | source schema | textarea | Description | as PRJ-02.E10 | — | — |
+| PRJ-03.E11 | source schema | text input | Version | as PRJ-02.E11 | — | — |
 | PRJ-03.E12 | source schema | select `#ssType` | Type | as PRJ-02.E12; can be changed after creation | — | — |
 | PRJ-03.E13 | buttons | submit `#create_button` | Update | validates, saves all fields, toast "Project Updated", stays on the page | `PATCH /projects/{id}` | — |
 | PRJ-03.E14 | buttons | button `#delete_button` | Delete | opens "Delete It?" — "Are you sure you want to delete this project?" (No / Yes); Yes deletes the project record and reloads on `/` | `DELETE /projects/{id}` (`projects-provider.js:64`) | HOME-01 |
 | PRJ-03.E15 | buttons | link `#cancel_button` | Cancel | navigate | — | PRJ-01 |
 
-Check (phase 3): the default capture lists 44 interactive nodes: 16 page nodes — E01–E11 (11), E12
+Check: 44 interactive nodes = 16 page + 28 shell.
+
+Detail (phase 3): the default capture lists 44 interactive nodes: 16 page nodes — E01–E11 (11), E12
 (2 nodes), E13–E15 (3) — all matched; 28 shell nodes (SHELL-01).
 
 ## States

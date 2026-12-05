@@ -62,7 +62,9 @@ API calls on load: `GET /fields_registry/elements`, `/generic_triple_map_fragmen
 `/mapping_packages`, `/ontology/prefixed_terms`, `/sparql_test_suites/project/file_resources`, and
 two `POST /ontology/check_content_terms_validity` with empty content; all 200.
 
-Check (phase 3): 63 interactive nodes: 35 page nodes, all matched (E01; E02–E04; E05, E06; E07 as
+Check: 63 interactive nodes = 35 page + 28 shell.
+
+Detail (phase 3): 63 interactive nodes: 35 page nodes, all matched (E01; E02–E04; E05, E06; E07 as
 select + hidden input; E08; E09 as select + input; E10, E11 as menu item + checkbox each; E12 as
 select + input; 3 × 3 radios; 3 textareas; 3 switches E13/E16/E19; E22–E24) and 28 shell nodes.
 

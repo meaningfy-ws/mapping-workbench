@@ -36,4 +36,6 @@ Rename or describe a collection and open its file manager.
 
 Identical to TDS-03 apart from the API and labels (same shared form, same hooks-order warning).
 
-Check: the default capture lists 34 interactive nodes: 6 page nodes (E01–E06) and 28 shell nodes.
+Check: 34 interactive nodes = 6 page + 28 shell.
+
+Detail: the default capture lists 34 interactive nodes: 6 page nodes (E01–E06) and 28 shell nodes.

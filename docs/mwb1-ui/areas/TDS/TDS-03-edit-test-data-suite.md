@@ -46,5 +46,7 @@ On load: `GET /test_data_suites/{id}`.
   on every load (console of `captures/TDS-03.json`). Same in TDS-04 and TDS-08, and the VMR copies.
 - Package membership cannot be edited here (create only).
 
-Check: the default capture lists 34 interactive nodes: 6 page nodes (E01–E06, all matched) and 28
+Check: 34 interactive nodes = 6 page + 28 shell.
+
+Detail: the default capture lists 34 interactive nodes: 6 page nodes (E01–E06, all matched) and 28
 shell nodes (SHELL-01).

@@ -38,7 +38,9 @@ packages at once. Queries are added afterwards in the resource manager (SPQ-05).
 E05/E06: the hidden `<input>` of the MUI select is listed as a separate node in the capture; it
 belongs to E03.
 
-Check (phase 3): 39 interactive nodes: 11 page nodes (E01–E08, plus the select's hidden input and
+Check: 39 interactive nodes = 11 page + 28 shell.
+
+Detail (phase 3): 39 interactive nodes: 11 page nodes (E01–E08, plus the select's hidden input and
 the two `<li>` wrappers of E05/E06), all matched; 28 shell nodes (SHELL-01).
 
 ## States

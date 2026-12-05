@@ -43,5 +43,7 @@ Read and change one lookup file's metadata and content.
 - Filename stays empty after an upload through the dialog: the dialog does not send `filename`, and
   the server derives it only when a `filename` field is present (`backend/file_resource/models/file_resource.py:37`).
 
-Check: the default capture lists 39 interactive nodes: 11 page nodes (matched to E01–E10; the editor
+Check: 39 interactive nodes = 11 page + 28 shell.
+
+Detail: the default capture lists 39 interactive nodes: 11 page nodes (matched to E01–E10; the editor
 is not in the snapshot) and 28 shell nodes.

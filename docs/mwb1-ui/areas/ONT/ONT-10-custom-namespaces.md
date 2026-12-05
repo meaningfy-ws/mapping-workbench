@@ -29,7 +29,9 @@ Target tabs (unlike ONT-06).
 |---|---|---|---|---|---|---|
 | ONT-10.E01 | toolbar | icon button + text input | (search) / Search | Enter filters client side on prefix and URI | — | — |
 | ONT-10.E02 | toolbar | link button `#add_namespace_button` | + Add | navigate | — | ONT-11 (`index.js:47`) |
-| ONT-10.E03 | table | scroll region + sort headers | PREFIX, URI | client-side sort | — | — |
+| ONT-10.E03a | table | scroll region | (table) | scrolls the table | — | — |
+| ONT-10.E03b | table | sort header | PREFIX | client-side sort | — | — |
+| ONT-10.E03c | table | sort header | URI | client-side sort | — | — |
 | ONT-10.E04 | table | menu button (one per row) | … | opens the row menu: **Delete only** (`api/ontology-namespaces-custom/index.js:12-14`) | — | /row-actions |
 | ONT-10.E05 | row menu | menu item | Delete | "Delete It?" No / Yes; Yes deletes, toast "Deleted" | `DELETE /ontology/namespaces_custom/{id}` → 200 | /deleted |
 | ONT-10.E06 | pagination | 25 / first / prev / next / last | page through | — | — | — |
@@ -54,6 +56,8 @@ API on load: `GET /ontology/namespaces_custom?page=0` (no project parameter).
   signature, without reloading the store).
 
 ## Check
+
+Check: 39 interactive nodes = 11 page + 28 shell.
 
 Default capture (empty): 39 interactive nodes = 11 page nodes (search button + input E01, Add E02,
 scroll region + 2 sort headers E03, 5 pagination E06), all matched, + 28 shell nodes (SHELL-01).

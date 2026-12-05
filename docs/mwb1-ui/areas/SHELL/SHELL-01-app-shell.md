@@ -106,7 +106,9 @@ Non-interactive: title "Mapping Process", version label.
 
 API calls on every page load (shell): `GET /users/me`, `GET /app/settings`, `GET /projects?page=0`.
 
-Check (phase 3): the wide-layout capture (`captures/SHELL-01.json`) has 47 interactive nodes:
+Check: 47 interactive nodes = 19 page + 28 shell.
+
+Detail (phase 3): the wide-layout capture (`captures/SHELL-01.json`) has 47 interactive nodes:
 shell 28 (top bar 4, stepper 12 = 6 links + 6 inner buttons, side rail 10 incl. the scrollable
 region and logo, settings 1, help iframe 1) and the 19 HOME links. Popover and drawer elements are
 counted in their state captures.
@@ -127,7 +129,8 @@ counted in their state captures.
 | light | `img/SHELL-01-light.png` | light colour scheme |
 | horizontal | `img/SHELL-01-horizontal.png` | horizontal layout |
 | horizontal-notifications | `img/SHELL-01-horizontal-notifications.png` | template sample notifications (FIND-009) |
-| no project selected | — | not captured yet: needs a user without a session project (phase 0.8) |
+| no-project | `img/SHELL-01-no-project.png` | non-admin user `zz-capture@example.com` with `settings.session.project = null`, on `/app`: the side rail keeps only the logo, project switch (no colour dot) and Dashboard; the seven stage entries are hidden (`side-nav.js:232`) and there is no stepper. The home guide below still links to every stage. 28 interactive nodes (`captures/SHELL-01-no-project.json`). |
+| no-project-switch | `img/SHELL-01-no-project-switch.png` | project menu for that user: search, every project in the database (the admin's "eForms SDK 1.13 (local)" too, none selected), Create Project; no View Projects (not admin). |
 
 ## Observations
 

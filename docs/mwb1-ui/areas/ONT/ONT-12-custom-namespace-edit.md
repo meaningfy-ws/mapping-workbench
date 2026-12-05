@@ -48,5 +48,7 @@ Back link "Custom Namespaces"; header (prefix, id chip); card "Edit Custom Names
 
 ## Check
 
+Check: 33 interactive nodes = 5 page + 28 shell.
+
 Default capture: 33 interactive nodes = 5 page nodes (E01–E05), all matched, + 28 shell nodes
 (SHELL-01).

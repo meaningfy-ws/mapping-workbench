@@ -34,7 +34,9 @@ Change a suite's title, type and description, or jump to its queries.
 | SPQ-03.E06 | Actions | button | Resources | navigate | — | SPQ-05 |
 | SPQ-03.E07 | Actions | link button | Cancel | navigate | — | SPQ-01 |
 
-Check (phase 3): 36 interactive nodes: 8 page nodes (E01–E07 plus the select's hidden input), all
+Check: 36 interactive nodes = 8 page + 28 shell.
+
+Detail (phase 3): 36 interactive nodes: 8 page nodes (E01–E07 plus the select's hidden input), all
 matched; 28 shell nodes (SHELL-01).
 
 ## States

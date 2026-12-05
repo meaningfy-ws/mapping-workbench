@@ -51,5 +51,7 @@ Back link "Ontology Namespaces"; card "Create Ontology Namespace"; action card.
 
 ## Check
 
+Check: 35 interactive nodes = 7 page + 28 shell.
+
 Default capture: 35 interactive nodes = 7 page nodes (E01, E02, E03, E04 as menu item + checkbox,
 E05, E06), all matched, + 28 shell nodes (SHELL-01).

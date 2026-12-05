@@ -6,7 +6,7 @@ Model: `mapping_workbench/backend/fields_registry/models/field_registry.py@6cb16
 | id | requirement | trace |
 |---|---|---|
 | REQ-FN-001 | Each project shall hold a registry of structural elements. A structural element is either a **node** (a non-leaf XPath, id `ND-*`) or a **field** (a leaf XPath, id `BT-*`/`OPP-*`/`OPT-*`). Each one has an SDK element id, an optional name, a parent node id, an absolute XPath, a relative XPath, a repeatable flag, a business-term id and description, and the SDK versions it appears in. | FN-01.E19, FN-04.E02; `field_registry.py:90@6cb1672c` |
-| REQ-FN-002 | A structural element's identity shall be derived from its content (a hash), so that the same element imported twice is stored once. | `field_registry.py:216@6cb1672c` |
+| REQ-FN-002 | A structural element's identity shall be derived from its content (a hash), so that the same element imported twice is stored once. | `mapping_workbench/backend/fields_registry/models/field_registry.py:216@6cb1672c` |
 | REQ-FN-003 | The user shall list all structural elements of the project with id/name, parent node and type. The list can be searched by id and absolute XPath, filtered by type (node / field), sorted by element, parent and type, and paged. | FN-01.E02–E18; `overview/index.js:32@6cb1672c` |
 | REQ-FN-004 | The user shall expand a list row to read the absolute and relative XPath, the repeatable flag and the versions without leaving the list. | FN-01.E19; `list-table.js@6cb1672c` |
 | REQ-FN-005 | The user shall create a structural element by entering an SDK element id, an absolute XPath, a relative XPath and a parent node id. The id and the absolute XPath are required. | FN-02.E02–E06; `fields-and-nodes/edit-form.js:81@6cb1672c` |

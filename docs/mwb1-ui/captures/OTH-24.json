@@ -1,0 +1,69 @@
+{
+ "id": "OTH-24",
+ "state": null,
+ "route": "/auth/amplify/forgot-password",
+ "final_url": "/auth/amplify/forgot-password",
+ "title": "400: Issuer mismatch, currently using JWT | Mapping Workbench",
+ "steps": [],
+ "width": 1600,
+ "elements": [
+  {
+   "tag": "button",
+   "role": null,
+   "type": "button",
+   "text": "",
+   "aria": null,
+   "name": null,
+   "href": null,
+   "title": null,
+   "disabled": false,
+   "x": 1524,
+   "y": 768,
+   "w": 44,
+   "h": 44
+  },
+  {
+   "tag": "iframe",
+   "role": "application",
+   "type": null,
+   "text": "",
+   "aria": "JSD widget",
+   "name": "JSD widget",
+   "href": null,
+   "title": "JSD widget",
+   "disabled": false,
+   "x": 8,
+   "y": 825,
+   "w": 11,
+   "h": 10
+  }
+ ],
+ "api_calls": [],
+ "console": [
+  {
+   "type": "error",
+   "text": "Failed to load resource: net::ERR_NETWORK_CHANGED"
+  },
+  {
+   "type": "error",
+   "text": "Failed to load resource: net::ERR_NETWORK_CHANGED"
+  },
+  {
+   "type": "error",
+   "text": "Failed to load resource: net::ERR_NETWORK_CHANGED"
+  },
+  {
+   "type": "error",
+   "text": "Failed to load resource: net::ERR_NETWORK_CHANGED"
+  },
+  {
+   "type": "error",
+   "text": "Failed to load resource: net::ERR_NETWORK_CHANGED"
+  },
+  {
+   "type": "warning",
+   "text": "{msg: An error has occurred checking the feature gate. Only the first occurrence of this error is logged., gateName: use_frontend_feature_encoding_sdk_platform, error: Error: Client must be initialized before using this method\n    at Object.assertReady (https://jsd-w…}"
+  }
+ ],
+ "page_errors": []
+}

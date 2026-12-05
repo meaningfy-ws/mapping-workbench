@@ -30,7 +30,9 @@ Read and change one shape file: metadata and Turtle content.
 | SHC-07.E09 | Actions | submit | Update | saves, toast, full page reload | `PATCH /shacl_test_suites/file_resources/{fid}` | SHC-07 |
 | SHC-07.E10 | Actions | link button | Cancel | navigates to the suite list | — | SHC-01 |
 
-Check (phase 3): 39 interactive nodes: 11 page nodes, all matched; 28 shell nodes. The default image
+Check: 39 interactive nodes = 11 page + 28 shell.
+
+Detail (phase 3): 39 interactive nodes: 11 page nodes, all matched; 28 shell nodes. The default image
 is viewport-only: the 343 kB `ePO_core_shapes.ttl` makes the full page very long.
 
 ## States

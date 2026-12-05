@@ -82,7 +82,9 @@ On load: `GET /test_data_suites/{id}/file_resources?page=0&limit=25`, `GET /test
   card's second line shows `<identifier>.XML`, not the file name.
 - No link to the file view page (TDS-08) exists anywhere: cards and menus open the edit page.
 
-Check: the default capture lists 66 interactive nodes: 38 page nodes (Upload, Add, 2 breadcrumb
+Check: 66 interactive nodes = 38 page + 28 shell.
+
+Detail: the default capture lists 66 interactive nodes: 38 page nodes (Upload, Add, 2 breadcrumb
 links, search input, 2 view toggles, 25 card menu buttons, 6 pagination controls — matched to
 E01–E14; card titles and icons are clickable `Typography`/`Box`, not in the snapshot) and 28 shell
 nodes (SHELL-01).

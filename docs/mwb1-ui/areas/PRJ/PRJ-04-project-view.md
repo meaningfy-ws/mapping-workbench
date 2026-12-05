@@ -34,7 +34,9 @@ explained in PRJ-02).
 | PRJ-04.E03 | buttons | button | Edit | navigate | — | PRJ-03 |
 | PRJ-04.E04 | buttons | button | Delete | **deletes at once, no confirmation**, then goes to the list | `DELETE /projects/{id}` (`basic-details.js:36`) | PRJ-01 |
 
-Check (phase 3): the default capture lists 32 interactive nodes: 4 page nodes (E01–E04, all
+Check: 32 interactive nodes = 4 page + 28 shell.
+
+Detail (phase 3): the default capture lists 32 interactive nodes: 4 page nodes (E01–E04, all
 matched) and 28 shell nodes (SHELL-01).
 
 ## States

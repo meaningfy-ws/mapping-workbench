@@ -26,7 +26,9 @@ Read-only title and description of a SHACL suite, with Edit and Delete. Identica
 
 Not acted on: E04 on `epo` (the behaviour is captured on SPQ-04/deleted).
 
-Check (phase 3): 32 interactive nodes: 4 page nodes, all matched; 28 shell nodes.
+Check: 32 interactive nodes = 4 page + 28 shell.
+
+Detail (phase 3): 32 interactive nodes: 4 page nodes, all matched; 28 shell nodes.
 
 ## States
 

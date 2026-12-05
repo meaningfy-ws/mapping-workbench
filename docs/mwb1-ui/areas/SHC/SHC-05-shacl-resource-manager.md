@@ -34,7 +34,9 @@ one. Same page and components as SPQ-05 (the shared resource-manager pattern is 
 | SHC-05.E10 | Pagination | select | rows per page | page size | `GET …/file_resources?page=&limit=` | — |
 | SHC-05.E11 | Pagination | buttons | first / previous / 1 / next / last | paging | same | — |
 
-Check (phase 3): 41 interactive nodes: 13 page nodes (E01–E06, one ⋮, E10, E11 ×5), all matched;
+Check: 41 interactive nodes = 13 page + 28 shell.
+
+Detail (phase 3): 41 interactive nodes: 13 page nodes (E01–E06, one ⋮, E10, E11 ×5), all matched;
 28 shell nodes.
 
 ## States

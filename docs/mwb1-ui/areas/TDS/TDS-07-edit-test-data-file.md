@@ -74,7 +74,9 @@ On load: `GET /test_data_suites/file_resources/{fid}`, `GET …/file_resources/{
 - Transform history is empty for every file in this project (the package processing run had not
   produced history at capture time), so Compare was not seen.
 
-Check: the default capture lists 43 interactive nodes: 15 page nodes (back link, title, description,
+Check: 43 interactive nodes = 15 page + 28 shell.
+
+Detail: the default capture lists 43 interactive nodes: 15 page nodes (back link, title, description,
 path, filename, format select + input, Upload File label + input, identifier, transform checkbox,
 package select + input, Update, Cancel — matched to E01–E17; editors E09, E15 and the Compare
 controls are not in the snapshot) and 28 shell nodes (SHELL-01).

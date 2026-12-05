@@ -92,6 +92,8 @@ prefix** for `http://data.europa.eu/a4g/ontology#` (the files' `@prefix :`). The
 
 ## Check
 
+Check: 105 interactive nodes = 77 page + 28 shell.
+
 Default capture: 105 interactive nodes = 77 page nodes (4 tabs, 2 search buttons, Add, 2 inputs,
 2 scroll regions, 4 sort headers, 25 row menus + 25 Syncable switches, 7 left pagination, 5 right
 pagination), all matched, + 28 shell nodes (SHELL-01).

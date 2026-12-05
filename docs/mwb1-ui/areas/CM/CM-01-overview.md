@@ -109,7 +109,9 @@ API calls on load: `GET /conceptual_mapping_rules?project=…&page=0` (all 1226 
 `GET /sparql_test_suites/project/file_resources?type=cm_assertion` (all 917), plus the shell calls;
 all 200. Searching, filtering, sorting and paging are done in the browser.
 
-Check (phase 3): the default capture at 1600 px lists 120 interactive nodes: 92 page nodes, all
+Check: 120 interactive nodes = 92 page + 28 shell.
+
+Detail (phase 3): the default capture at 1600 px lists 120 interactive nodes: 92 page nodes, all
 matched (E01–E03 tabs; E04, E05, E07, E09, E10, E11; E12; the table's scroll region; E13; 25 × E14;
 19 × E20 — rows without notes have none; 25 × E21; 11 × E24/E25) and 28 shell nodes (SHELL-01).
 E15–E19 are not in the default count: E15 has no href (not focusable), E16–E19 only render on row
@@ -137,9 +139,8 @@ hover (they appear in the dialog-state captures).
 | Packages dialog | `img/CM-01-packages-dialog.png` | All Packages + the one package, both ticked. |
 | SPARQL assertions dialog | `img/CM-01-sparql-dialog.png` | empty selector. |
 | rows per page menu | `img/CM-01-rows-per-page.png` | 5, 10, 25, 50, All. |
-
-Empty state (no rules): not reachable without a second project (PLAN 0.8); from the code it is the
-button E26 alone under an empty table.
+| empty | `img/CM-01-empty.png` | empty project "ZZ capture empty project" (non-admin user `zz-capture`): tabs, search, Filter, Generate SHACL, Add, Generate CM Assertions Queries stay; no table, an info box "No Data !" and E26 "Create Conceptual Rule". `GET /conceptual_mapping_rules?project=…&page=0` 200. 38 interactive nodes (`captures/CM-01-empty.json`). |
+| no-project | `img/CM-01-no-project.png` | user with no session project: no stepper, skeleton rows that never resolve (no rules request is sent) and E26 under them. |
 
 ## Observations
 

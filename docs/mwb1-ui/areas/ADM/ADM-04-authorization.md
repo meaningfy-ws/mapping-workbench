@@ -45,12 +45,16 @@ display settings). Every API call except auth requires an active **and verified*
 | ADM-04.E01 | search | text input | Search customers | filters by name or email (client side) when Enter is pressed | — | — |
 | ADM-04.E02 | table head | sort header | Name | sorts by email (client side) | — | — |
 | ADM-04.E03 | row | checkbox | Is_Authorized | tick: authorize (activate + verify); untick: unauthorize (deactivate + unverify); no confirmation. Disabled for the logged-in user and for superusers | `POST /users/authorize` / `POST /users/unauthorize` body `{ids:[id]}` | — |
-| ADM-04.E04 | row | select | Type | sets the user's only role: admin, user or api; disabled for the logged-in user and superusers | `POST /users/update_roles` body `{ids:[id], roles:[role]}` | `img/ADM-04-role-menu.png` |
+| ADM-04.E04a | row | select | Type (row showing `admin`) | sets the user's only role: admin, user or api; disabled for the logged-in user and superusers (disabled in the capture) | `POST /users/update_roles` body `{ids:[id], roles:[role]}` | `img/ADM-04-role-menu.png` |
+| ADM-04.E04b | row | select | Type (row showing `user`) | as E04a (enabled in the capture) | `POST /users/update_roles` body `{ids:[id], roles:[role]}` | `img/ADM-04-role-menu.png` |
 | ADM-04.E05 | pagination | select + icon buttons | rows per page (5/10/25/50/All); first / previous / page / next / last | client-side paging | — | — |
+| ADM-04.E06 | table | scroll region | (table, "scrollable content") | scrolls the table | — | — |
 
 Load calls: `GET /users?page=0` (all users), `GET /users/roles/values`.
 
-Check (phase 3): the default capture lists 43 interactive nodes: 15 page nodes — E01, table region
+Check: 43 interactive nodes = 15 page + 28 shell.
+
+Detail (phase 3): the default capture lists 43 interactive nodes: 15 page nodes — E01, table region
 (1), E02, E03 (2 rows), E04 (2 rows × 2 nodes), E05 (6) — all matched; 28 shell nodes (SHELL-01).
 
 ## States

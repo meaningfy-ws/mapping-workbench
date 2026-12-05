@@ -17,7 +17,7 @@ they start with `mapping_workbench/backend/`; all at `@6cb1672c`.
 | REQ-VMR-010 | The system shall let a user create a file from typed content or a chosen file, with title (required), description, path list, file name and format (required). | VMR-06.E02–E09; `sections/app/file-manager/file-resource-edit-form.js:63` |
 | REQ-VMR-011 | The system shall let a user edit a file's metadata and content in a syntax-highlighted editor (CSV, JSON). | VMR-07.E02–E09; `file-resource-edit-form.js:249` |
 | REQ-VMR-012 | The system shall let a user delete a single file (with confirmation). | VMR-05.E10 (no confirmation, FIND); `sections/app/file-manager/item-list-card.js:31` |
-| REQ-VMR-013 | The value-mapping resources of a package shall be available to that package's processing (transformation). | `api/resource-collections/index.js:12` (`MAPPING_PACKAGE_LINK_FIELD`); package processing (PKG) |
+| REQ-VMR-013 | The value-mapping resources of a package shall be available to that package's processing (transformation). | `mapping_workbench/frontend/src/api/resource-collections/index.js:12` (`MAPPING_PACKAGE_LINK_FIELD`); package processing (PKG) |
 
 Not derived: VMR-04/VMR-08 view pages (unreachable, broken), Copy Link (no-op), the unused
 `ItemDrawer`, the XML format the HOME guide mentions but the UI does not offer.

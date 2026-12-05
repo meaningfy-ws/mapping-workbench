@@ -70,7 +70,9 @@ CM-02/03, CM-01 cell dialogs or CM-06.
 API calls on load: `GET /conceptual_mapping_rules` (all rules), `GET /fields_registry/elements`
 (all), `GET /ontology/terms` (all), shell calls; all 200.
 
-Check (phase 3): 89 interactive nodes: 61 page nodes, all matched (E01–E03; E04, E05; E07; table
+Check: 89 interactive nodes = 61 page + 28 shell.
+
+Detail (phase 3): 89 interactive nodes: 61 page nodes, all matched (E01–E03; E04, E05; E07; table
 scroll region; E08–E14; 11 × E15; 25 × E16; 11 × E21/E22) and 28 shell nodes. Drawer and dialog
 elements are in the state captures.
 

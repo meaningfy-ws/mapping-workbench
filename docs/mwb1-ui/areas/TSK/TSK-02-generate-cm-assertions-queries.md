@@ -34,7 +34,9 @@ conceptual mapping rules: one query per rule, saved as files of the project's SP
 | TSK-02.E03 | option | checkbox | Cleanup | sends `cleanup: true`: delete the existing CM assertion queries of the project first | — | — |
 | TSK-02.E04 | action | button `#run_button` | Run | starts the task; toast "… successfully started."; disabled while the request runs | `POST /tasks/generate_cm_assertions_queries` body `{project, cleanup}` | task in TSK-01 |
 
-Check (phase 3): the default capture lists 32 interactive nodes: 4 page nodes (E01–E04, all matched)
+Check: 32 interactive nodes = 4 page + 28 shell.
+
+Detail (phase 3): the default capture lists 32 interactive nodes: 4 page nodes (E01–E04, all matched)
 and 28 shell nodes (SHELL-01).
 
 ## States

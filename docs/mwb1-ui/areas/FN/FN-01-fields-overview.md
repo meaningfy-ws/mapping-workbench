@@ -73,7 +73,9 @@ Local data: 1563 elements, all from SDK **1.13.3** (307 nodes, 1256 fields; 98 r
 
 Repeated per row: E15, E16 (25 rows on a page).
 
-Check (phase 3): the capture lists 101 interactive nodes: 73 page nodes (3 tabs, search icon and
+Check: 101 interactive nodes = 73 page + 28 shell.
+
+Detail (phase 3): the capture lists 101 interactive nodes: 73 page nodes (3 tabs, search icon and
 input, Filter, Add, Import, the table region, 3 sort headers, 25 chevrons, 25 action buttons, rows
 per page, 10 page buttons; all matched to E01–E23) and 28 shell nodes (SHELL-01). E06 is hidden
 until a search is applied; E08, E17–E21 appear in their states.

@@ -46,5 +46,7 @@ Create, Cancel.
   = "Value Mapping Resources", `api/resource-collections/index.js:8`).
 - As TDS-02: lands on the list, not on the new collection's file manager.
 
-Check: the default capture lists 37 interactive nodes: 9 page nodes (matched to E01–E07) and 28
+Check: 37 interactive nodes = 9 page + 28 shell.
+
+Detail: the default capture lists 37 interactive nodes: 9 page nodes (matched to E01–E07) and 28
 shell nodes (SHELL-01).

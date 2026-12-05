@@ -34,7 +34,9 @@ As SPQ-04: back link, header (suite title `cm_assertions` + suite id chip), tab 
 Not acted on: E04 on `cm_assertions` (it would delete all 917 queries). The behaviour is the one
 captured on SPQ-04/deleted.
 
-Check (phase 3): 32 interactive nodes: 4 page nodes, all matched; 28 shell nodes.
+Check: 32 interactive nodes = 4 page + 28 shell.
+
+Detail (phase 3): 32 interactive nodes: 4 page nodes, all matched; 28 shell nodes.
 
 ## States
 

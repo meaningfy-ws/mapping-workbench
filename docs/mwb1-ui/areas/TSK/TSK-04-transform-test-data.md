@@ -31,7 +31,9 @@ RDF result of each file.
 | TSK-04.E02 | scope | radio `filter_project` | Current | the session project (the only choice) | — | — |
 | TSK-04.E03 | action | button `#run_button` | Run | starts the task; toast | `POST /tasks/transform_test_data` body `{project}` | task in TSK-01 |
 
-Check (phase 3): the default capture lists 31 interactive nodes: 3 page nodes (E01–E03, all matched)
+Check: 31 interactive nodes = 3 page + 28 shell.
+
+Detail (phase 3): the default capture lists 31 interactive nodes: 3 page nodes (E01–E03, all matched)
 and 28 shell nodes (SHELL-01).
 
 ## States

@@ -31,7 +31,9 @@ without the Type field; the editor highlights Turtle.
 | SHC-06.E09 | Actions | submit | Create | creates; toast; navigates to the list | `POST /shacl_test_suites/{id}/file_resources` | SHC-05 |
 | SHC-06.E10 | Actions | link button | Cancel | navigates to the suite list, not SHC-05 | — | SHC-01 |
 
-Check (phase 3): 39 interactive nodes: 11 page nodes (E01–E10 plus the select's hidden input), all
+Check: 39 interactive nodes = 11 page + 28 shell.
+
+Detail (phase 3): 39 interactive nodes: 11 page nodes (E01–E10 plus the select's hidden input), all
 matched; 28 shell nodes. The editor is not counted.
 
 ## States
