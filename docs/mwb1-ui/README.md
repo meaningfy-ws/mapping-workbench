@@ -84,8 +84,11 @@ Behaviour worth knowing, linked to findings (FIND-nnn).
 | Backend | `venv/bin/uvicorn mapping_workbench.backend.core.entrypoints.api.main:app --host 127.0.0.1 --port 8000` (Python 3.10 venv, plus `setuptools<80` for pyshacl) | <http://localhost:8000/api/v1/docs> |
 | Frontend | `npm run dev` in `mapping_workbench/frontend` | <http://localhost:3000> |
 
-Run the backend and frontend detached (`setsid nohup … &`) or with no time limit: a processing run
-takes ~35 min, and a supervisor that stops the backend mid-run loses the run (2026-12-05, run 2).
+Run the backend and frontend as user services, outside any agent session:
+`systemd-run --user --unit=mwb1-backend …` and `--unit=mwb1-frontend …`; stop them with
+`systemctl --user stop mwb1-backend mwb1-frontend`. A processing run takes ~35 min, and the end
+of an agent session stops everything it started, `setsid nohup` included, which loses the run
+(2026-12-05: run 2 at 15:58, run 5 at 19:56).
 
 Login `admin@example.com` / `admin` (local only). Configuration: `.env` at the repository root and
 `.env` in `mapping_workbench/frontend/`, both ignored by git.
