@@ -1,0 +1,62 @@
+{
+ "id": "ADM-04",
+ "state": "newuser-landing",
+ "route": "/auth/jwt/register",
+ "final_url": "/app",
+ "title": "Mapping Workbench",
+ "steps": [
+  "fill:input[name=name]|ZZ capture user",
+  "fill:input[name=username]|zz-capture@example.com",
+  "fill:input[name=password]|ZZcapture-2026",
+  "click:input[name=policy]",
+  "click:button[type=submit]",
+  "wait:6000"
+ ],
+ "width": 1600,
+ "elements": [
+  {
+   "tag": "iframe",
+   "role": "application",
+   "type": null,
+   "text": "",
+   "aria": "JSD widget",
+   "name": "JSD widget",
+   "href": null,
+   "title": "JSD widget",
+   "disabled": false,
+   "x": 8,
+   "y": 755,
+   "w": 70,
+   "h": 80
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "type": "button",
+   "text": "",
+   "aria": null,
+   "name": null,
+   "href": null,
+   "title": null,
+   "disabled": false,
+   "x": 1524,
+   "y": 768,
+   "w": 44,
+   "h": 44
+  }
+ ],
+ "api_calls": [
+  {
+   "method": "POST",
+   "url": "/api/v1/auth/register",
+   "status": 201
+  }
+ ],
+ "console": [
+  {
+   "type": "warning",
+   "text": "{msg: An error has occurred checking the feature gate. Only the first occurrence of this error is logged., gateName: use_frontend_feature_encoding_sdk_platform, error: Error: Client must be initialized before using this method\n    at Object.assertReady (https://jsd-w…}"
+  }
+ ],
+ "page_errors": []
+}

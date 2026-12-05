@@ -1,0 +1,796 @@
+{
+ "id": "TDS-07",
+ "state": "rdf-edit",
+ "route": "/app/test-data-suites/6b14176beb687b428af7e2ff/resource-manager/6b141808eb687b428af7e300/edit",
+ "final_url": "/app/test-data-suites/6b14176beb687b428af7e2ff/resource-manager/6b141808eb687b428af7e300/edit",
+ "title": "App: Test Data File Resource Edit | Mapping Workbench",
+ "steps": [
+  "fill:xpath=(//div[contains(@class,'cm-content')])[2]|<a> <b> <c> .",
+  "wait:1000",
+  "click:role=button[name='Update']",
+  "wait:4000"
+ ],
+ "width": 1600,
+ "elements": [
+  {
+   "tag": "a",
+   "role": null,
+   "type": null,
+   "text": "Test Data File Resources",
+   "aria": null,
+   "name": null,
+   "href": "/app/test-data-suites/6b14176beb687b428af7e2ff/resource-manager",
+   "title": null,
+   "disabled": false,
+   "x": 112,
+   "y": 174,
+   "w": 198,
+   "h": 24
+  },
+  {
+   "tag": "input",
+   "role": null,
+   "type": "text",
+   "text": "ZZ capture file.xml",
+   "aria": null,
+   "name": "title",
+   "href": null,
+   "title": null,
+   "disabled": false,
+   "x": 137,
+   "y": 409,
+   "w": 1414,
+   "h": 53
+  },
+  {
+   "tag": "textarea",
+   "role": null,
+   "type": null,
+   "text": "edited by capture",
+   "aria": null,
+   "name": "description",
+   "href": null,
+   "title": null,
+   "disabled": false,
+   "x": 149,
+   "y": 513,
+   "w": 1390,
+   "h": 120
+  },
+  {
+   "tag": "textarea",
+   "role": null,
+   "type": null,
+   "text": "",
+   "aria": null,
+   "name": "path",
+   "href": null,
+   "title": null,
+   "disabled": false,
+   "x": 149,
+   "y": 692,
+   "w": 1390,
+   "h": 120
+  },
+  {
+   "tag": "input",
+   "role": null,
+   "type": "text",
+   "text": "",
+   "aria": null,
+   "name": "filename",
+   "href": null,
+   "title": null,
+   "disabled": false,
+   "x": 137,
+   "y": 846,
+   "w": 1414,
+   "h": 53
+  },
+  {
+   "tag": "div",
+   "role": "combobox",
+   "type": null,
+   "text": "​",
+   "aria": null,
+   "name": null,
+   "href": null,
+   "title": null,
+   "disabled": false,
+   "x": 137,
+   "y": 925,
+   "w": 1414,
+   "h": 57
+  },
+  {
+   "tag": "input",
+   "role": null,
+   "type": null,
+   "text": "XML",
+   "aria": null,
+   "name": null,
+   "href": null,
+   "title": null,
+   "disabled": false,
+   "x": 137,
+   "y": 961,
+   "w": 1414,
+   "h": 21
+  },
+  {
+   "tag": "label",
+   "role": "button",
+   "type": null,
+   "text": "Upload File",
+   "aria": null,
+   "name": null,
+   "href": null,
+   "title": null,
+   "disabled": false,
+   "x": 136,
+   "y": 1659,
+   "w": 370,
+   "h": 41
+  },
+  {
+   "tag": "input",
+   "role": null,
+   "type": "file",
+   "text": "",
+   "aria": null,
+   "name": "file",
+   "href": null,
+   "title": null,
+   "disabled": false,
+   "x": 233,
+   "y": 1669,
+   "w": 253,
+   "h": 21
+  },
+  {
+   "tag": "input",
+   "role": null,
+   "type": "text",
+   "text": "zz-capture-file",
+   "aria": null,
+   "name": "identifier",
+   "href": null,
+   "title": null,
+   "disabled": false,
+   "x": 137,
+   "y": 1789,
+   "w": 1414,
+   "h": 53
+  },
+  {
+   "tag": "input",
+   "role": null,
+   "type": "checkbox",
+   "text": "",
+   "aria": null,
+   "name": null,
+   "href": null,
+   "title": null,
+   "disabled": false,
+   "x": 142,
+   "y": 1893,
+   "w": 42,
+   "h": 42
+  },
+  {
+   "tag": "div",
+   "role": "region",
+   "type": null,
+   "text": "local",
+   "aria": "scrollable content",
+   "name": null,
+   "href": null,
+   "title": null,
+   "disabled": false,
+   "x": 0,
+   "y": 1950,
+   "w": 87,
+   "h": 900
+  },
+  {
+   "tag": "div",
+   "role": "combobox",
+   "type": null,
+   "text": "​",
+   "aria": null,
+   "name": null,
+   "href": null,
+   "title": null,
+   "disabled": true,
+   "x": 137,
+   "y": 1961,
+   "w": 1414,
+   "h": 57
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "type": "button",
+   "text": "",
+   "aria": "Language",
+   "name": null,
+   "href": null,
+   "title": null,
+   "disabled": false,
+   "x": 1484,
+   "y": 1966,
+   "w": 44,
+   "h": 50
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "type": "button",
+   "text": "UTC +1",
+   "aria": "Change time zone",
+   "name": null,
+   "href": null,
+   "title": null,
+   "disabled": false,
+   "x": 1364,
+   "y": 1970,
+   "w": 104,
+   "h": 43
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "type": "button",
+   "text": "",
+   "aria": null,
+   "name": null,
+   "href": null,
+   "title": null,
+   "disabled": false,
+   "x": 16,
+   "y": 1971,
+   "w": 40,
+   "h": 40
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "type": "button",
+   "text": "",
+   "aria": null,
+   "name": null,
+   "href": null,
+   "title": null,
+   "disabled": false,
+   "x": 1544,
+   "y": 1971,
+   "w": 40,
+   "h": 40
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "type": null,
+   "text": "",
+   "aria": null,
+   "name": null,
+   "href": "/",
+   "title": null,
+   "disabled": false,
+   "x": 20,
+   "y": 1975,
+   "w": 40,
+   "h": 40
+  },
+  {
+   "tag": "input",
+   "role": null,
+   "type": null,
+   "text": "",
+   "aria": null,
+   "name": "mapping_package_id",
+   "href": null,
+   "title": null,
+   "disabled": true,
+   "x": 137,
+   "y": 1997,
+   "w": 1414,
+   "h": 21
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "type": null,
+   "text": "Source & Target",
+   "aria": null,
+   "name": null,
+   "href": "/app/test-data-suites",
+   "title": null,
+   "disabled": false,
+   "x": 144,
+   "y": 2032,
+   "w": 201,
+   "h": 44
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "type": null,
+   "text": "Source & Target",
+   "aria": null,
+   "name": null,
+   "href": null,
+   "title": null,
+   "disabled": false,
+   "x": 144,
+   "y": 2032,
+   "w": 200,
+   "h": 44
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "type": null,
+   "text": "Elements Definition",
+   "aria": null,
+   "name": null,
+   "href": "/app/fields-and-nodes/overview",
+   "title": null,
+   "disabled": false,
+   "x": 346,
+   "y": 2032,
+   "w": 225,
+   "h": 44
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "type": null,
+   "text": "Elements Definition",
+   "aria": null,
+   "name": null,
+   "href": null,
+   "title": null,
+   "disabled": false,
+   "x": 346,
+   "y": 2032,
+   "w": 224,
+   "h": 44
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "type": null,
+   "text": "Conceptual Mappings",
+   "aria": null,
+   "name": null,
+   "href": "/app/conceptual-mapping-rules/overview",
+   "title": null,
+   "disabled": false,
+   "x": 571,
+   "y": 2032,
+   "w": 242,
+   "h": 44
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "type": null,
+   "text": "Conceptual Mappings",
+   "aria": null,
+   "name": null,
+   "href": null,
+   "title": null,
+   "disabled": false,
+   "x": 571,
+   "y": 2032,
+   "w": 241,
+   "h": 44
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "type": null,
+   "text": "Technical Mappings",
+   "aria": null,
+   "name": null,
+   "href": "/app/triple-map-fragments",
+   "title": null,
+   "disabled": false,
+   "x": 812,
+   "y": 2032,
+   "w": 228,
+   "h": 44
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "type": null,
+   "text": "Technical Mappings",
+   "aria": null,
+   "name": null,
+   "href": null,
+   "title": null,
+   "disabled": false,
+   "x": 812,
+   "y": 2032,
+   "w": 227,
+   "h": 44
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "type": null,
+   "text": "Quality Control",
+   "aria": null,
+   "name": null,
+   "href": "/app/sparql-test-suites",
+   "title": null,
+   "disabled": false,
+   "x": 1040,
+   "y": 2032,
+   "w": 193,
+   "h": 44
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "type": null,
+   "text": "Quality Control",
+   "aria": null,
+   "name": null,
+   "href": null,
+   "title": null,
+   "disabled": false,
+   "x": 1040,
+   "y": 2032,
+   "w": 192,
+   "h": 44
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "type": null,
+   "text": "Mapping Packages",
+   "aria": null,
+   "name": null,
+   "href": "/app/mapping-packages",
+   "title": null,
+   "disabled": false,
+   "x": 1233,
+   "y": 2032,
+   "w": 223,
+   "h": 44
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "type": null,
+   "text": "Mapping Packages",
+   "aria": null,
+   "name": null,
+   "href": null,
+   "title": null,
+   "disabled": false,
+   "x": 1233,
+   "y": 2032,
+   "w": 222,
+   "h": 44
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "type": null,
+   "text": "",
+   "aria": "Dashboard",
+   "name": null,
+   "href": "/",
+   "title": null,
+   "disabled": false,
+   "x": 0,
+   "y": 2110,
+   "w": 87,
+   "h": 32
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "type": null,
+   "text": "",
+   "aria": "Source & Target",
+   "name": null,
+   "href": "/app/test-data-suites",
+   "title": null,
+   "disabled": false,
+   "x": 0,
+   "y": 2158,
+   "w": 87,
+   "h": 32
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "type": null,
+   "text": "",
+   "aria": "Elements Definition",
+   "name": null,
+   "href": "/app/fields-and-nodes/develop",
+   "title": null,
+   "disabled": false,
+   "x": 0,
+   "y": 2206,
+   "w": 87,
+   "h": 32
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "type": null,
+   "text": "",
+   "aria": "Conceptual Mappings",
+   "name": null,
+   "href": "/app/conceptual-mapping-rules/develop",
+   "title": null,
+   "disabled": false,
+   "x": 0,
+   "y": 2254,
+   "w": 87,
+   "h": 32
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "type": null,
+   "text": "",
+   "aria": "Technical Mappings",
+   "name": null,
+   "href": "/app/triple-map-fragments",
+   "title": null,
+   "disabled": false,
+   "x": 0,
+   "y": 2302,
+   "w": 87,
+   "h": 32
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "type": null,
+   "text": "",
+   "aria": "Quality Control",
+   "name": null,
+   "href": "/app/sparql-test-suites",
+   "title": null,
+   "disabled": false,
+   "x": 0,
+   "y": 2350,
+   "w": 87,
+   "h": 32
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "type": null,
+   "text": "",
+   "aria": "Mapping Packages",
+   "name": null,
+   "href": "/app/mapping-packages",
+   "title": null,
+   "disabled": false,
+   "x": 0,
+   "y": 2398,
+   "w": 87,
+   "h": 32
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "type": null,
+   "text": "",
+   "aria": "Process Monitor",
+   "name": null,
+   "href": "/app/tasks",
+   "title": null,
+   "disabled": false,
+   "x": 0,
+   "y": 2446,
+   "w": 87,
+   "h": 32
+  },
+  {
+   "tag": "iframe",
+   "role": "application",
+   "type": null,
+   "text": "",
+   "aria": "JSD widget",
+   "name": "JSD widget",
+   "href": null,
+   "title": "JSD widget",
+   "disabled": false,
+   "x": 8,
+   "y": 2705,
+   "w": 70,
+   "h": 80
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "type": "button",
+   "text": "",
+   "aria": null,
+   "name": null,
+   "href": null,
+   "title": null,
+   "disabled": false,
+   "x": 1524,
+   "y": 2718,
+   "w": 44,
+   "h": 44
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "type": "submit",
+   "text": "Update",
+   "aria": null,
+   "name": null,
+   "href": null,
+   "title": null,
+   "disabled": false,
+   "x": 136,
+   "y": 2751,
+   "w": 89,
+   "h": 43
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "type": null,
+   "text": "Cancel",
+   "aria": null,
+   "name": null,
+   "href": "/app/test-data-suites",
+   "title": null,
+   "disabled": false,
+   "x": 249,
+   "y": 2751,
+   "w": 79,
+   "h": 43
+  }
+ ],
+ "api_calls": [
+  {
+   "method": "GET",
+   "url": "/api/v1/users/me",
+   "status": 200
+  },
+  {
+   "method": "GET",
+   "url": "/api/v1/projects?page=0",
+   "status": 200
+  },
+  {
+   "method": "GET",
+   "url": "/api/v1/app/settings",
+   "status": 200
+  },
+  {
+   "method": "GET",
+   "url": "/api/v1/test_data_suites/file_resources/6b141808eb687b428af7e300",
+   "status": 200
+  },
+  {
+   "method": "GET",
+   "url": "/api/v1/test_data_suites/file_resources/6b141808eb687b428af7e300/transform/history?project=6b140a06eb687b428af7d266",
+   "status": 200
+  },
+  {
+   "method": "GET",
+   "url": "/api/v1/mapping_packages?project=6b140a06eb687b428af7d266&page=0",
+   "status": 200
+  }
+ ],
+ "console": [
+  {
+   "type": "warning",
+   "text": "[HMR] Invalid message: [object Object]\nTypeError: Cannot read properties of undefined (reading 'pathname')\n    at eval (webpack-internal:///./node_modules/next/dist/client/dev/hot-middleware-client.js:29:44)\n    at processMessage (webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/hot-reloader-client.js:329:11)\n    at eval (webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/hot-reloader-client.js:72:7)\n    at WebSocket.handl"
+  },
+  {
+   "type": "warning",
+   "text": "[HMR] Invalid message: [object Object]\nTypeError: Cannot read properties of undefined (reading 'pathname')\n    at eval (webpack-internal:///./node_modules/next/dist/client/dev/hot-middleware-client.js:29:44)\n    at processMessage (webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/hot-reloader-client.js:329:11)\n    at eval (webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/hot-reloader-client.js:72:7)\n    at WebSocket.handl"
+  },
+  {
+   "type": "warning",
+   "text": "[HMR] Invalid message: [object Object]\nTypeError: Cannot read properties of undefined (reading 'pathname')\n    at eval (webpack-internal:///./node_modules/next/dist/client/dev/hot-middleware-client.js:29:44)\n    at processMessage (webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/hot-reloader-client.js:329:11)\n    at eval (webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/hot-reloader-client.js:72:7)\n    at WebSocket.handl"
+  },
+  {
+   "type": "warning",
+   "text": "[HMR] Invalid message: [object Object]\nTypeError: Cannot read properties of undefined (reading 'pathname')\n    at eval (webpack-internal:///./node_modules/next/dist/client/dev/hot-middleware-client.js:29:44)\n    at processMessage (webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/hot-reloader-client.js:329:11)\n    at eval (webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/hot-reloader-client.js:72:7)\n    at WebSocket.handl"
+  },
+  {
+   "type": "warning",
+   "text": "[HMR] Invalid message: [object Object]\nTypeError: Cannot read properties of undefined (reading 'pathname')\n    at eval (webpack-internal:///./node_modules/next/dist/client/dev/hot-middleware-client.js:29:44)\n    at processMessage (webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/hot-reloader-client.js:329:11)\n    at eval (webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/hot-reloader-client.js:72:7)\n    at WebSocket.handl"
+  },
+  {
+   "type": "warning",
+   "text": "[HMR] Invalid message: [object Object]\nTypeError: Cannot read properties of undefined (reading 'pathname')\n    at eval (webpack-internal:///./node_modules/next/dist/client/dev/hot-middleware-client.js:29:44)\n    at processMessage (webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/hot-reloader-client.js:329:11)\n    at eval (webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/hot-reloader-client.js:72:7)\n    at WebSocket.handl"
+  },
+  {
+   "type": "warning",
+   "text": "[HMR] Invalid message: [object Object]\nTypeError: Cannot read properties of undefined (reading 'pathname')\n    at eval (webpack-internal:///./node_modules/next/dist/client/dev/hot-middleware-client.js:29:44)\n    at processMessage (webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/hot-reloader-client.js:329:11)\n    at eval (webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/hot-reloader-client.js:72:7)\n    at WebSocket.handl"
+  },
+  {
+   "type": "warning",
+   "text": "{msg: An error has occurred checking the feature gate. Only the first occurrence of this error is logged., gateName: use_frontend_feature_encoding_sdk_platform, error: Error: Client must be initialized before using this method\n    at Object.assertReady (https://jsd-w…}"
+  },
+  {
+   "type": "error",
+   "text": "Warning: `value` prop on `%s` should not be null. Consider using an empty string to clear the component or `undefined` for uncontrolled components.%s input \n    at input\n    at eval (webpack-internal:///./node_modules/@emotion/react/dist/emotion-element-c39617d8.browser.esm.js:60:66)\n    at SelectInput (webpack-internal:///./node_modules/@mui/material/Select/SelectInput.js:136:30)\n    at eval (webpack-internal:///./node_modules/@emotion/react/dist/emotion-element-c39617d8.browser.esm.js:60:66)\n "
+  },
+  {
+   "type": "warning",
+   "text": "MUI: You have provided an out-of-range value `null` for the select (name=\"mapping_package_id\") component.\nConsider providing a value that matches one of the available options or ''.\nThe available values are ``."
+  },
+  {
+   "type": "warning",
+   "text": "MUI: You have provided an out-of-range value `null` for the select (name=\"mapping_package_id\") component.\nConsider providing a value that matches one of the available options or ''.\nThe available values are ``."
+  },
+  {
+   "type": "warning",
+   "text": "MUI: You have provided an out-of-range value `null` for the select (name=\"mapping_package_id\") component.\nConsider providing a value that matches one of the available options or ''.\nThe available values are ``."
+  },
+  {
+   "type": "warning",
+   "text": "MUI: You have provided an out-of-range value `null` for the select (name=\"mapping_package_id\") component.\nConsider providing a value that matches one of the available options or ''.\nThe available values are ``, `6b140b89eb687b428af7d848`."
+  },
+  {
+   "type": "error",
+   "text": "Warning: A component is changing a controlled input to be uncontrolled. This is likely caused by the value changing from a defined to undefined, which should not happen. Decide between using a controlled or uncontrolled input element for the lifetime of the component. More info: https://reactjs.org/link/controlled-components%s \n    at input\n    at eval (webpack-internal:///./node_modules/@emotion/react/dist/emotion-element-c39617d8.browser.esm.js:60:66)\n    at div\n    at eval (webpack-internal:/"
+  },
+  {
+   "type": "error",
+   "text": "MUI: A component is changing the controlled value state of Select to be uncontrolled.\nElements should not switch from uncontrolled to controlled (or vice versa).\nDecide between using a controlled or uncontrolled Select element for the lifetime of the component.\nThe nature of the state is determined during the first render. It's considered controlled if the value is not `undefined`.\nMore info: https://fb.me/react-controlled-components"
+  },
+  {
+   "type": "warning",
+   "text": "MUI: You have provided an out-of-range value `undefined` for the select component.\nConsider providing a value that matches one of the available options or ''.\nThe available values are `XML`, `JSON`."
+  },
+  {
+   "type": "error",
+   "text": "MUI: A component is changing the controlled checked state of SwitchBase to be uncontrolled.\nElements should not switch from uncontrolled to controlled (or vice versa).\nDecide between using a controlled or uncontrolled SwitchBase element for the lifetime of the component.\nThe nature of the state is determined during the first render. It's considered controlled if the value is not `undefined`.\nMore info: https://fb.me/react-controlled-components"
+  },
+  {
+   "type": "warning",
+   "text": "MUI: You have provided an out-of-range value `null` for the select (name=\"mapping_package_id\") component.\nConsider providing a value that matches one of the available options or ''.\nThe available values are ``, `6b140b89eb687b428af7d848`."
+  },
+  {
+   "type": "warning",
+   "text": "MUI: You have provided an out-of-range value `undefined` for the select component.\nConsider providing a value that matches one of the available options or ''.\nThe available values are `XML`, `JSON`."
+  },
+  {
+   "type": "warning",
+   "text": "MUI: You have provided an out-of-range value `undefined` for the select component.\nConsider providing a value that matches one of the available options or ''.\nThe available values are `XML`, `JSON`."
+  },
+  {
+   "type": "warning",
+   "text": "MUI: You have provided an out-of-range value `null` for the select (name=\"mapping_package_id\") component.\nConsider providing a value that matches one of the available options or ''.\nThe available values are ``, `6b140b89eb687b428af7d848`."
+  },
+  {
+   "type": "warning",
+   "text": "MUI: You have provided an out-of-range value `undefined` for the select component.\nConsider providing a value that matches one of the available options or ''.\nThe available values are `XML`, `JSON`."
+  },
+  {
+   "type": "warning",
+   "text": "MUI: You have provided an out-of-range value `null` for the select (name=\"mapping_package_id\") component.\nConsider providing a value that matches one of the available options or ''.\nThe available values are ``, `6b140b89eb687b428af7d848`."
+  },
+  {
+   "type": "warning",
+   "text": "MUI: You have provided an out-of-range value `undefined` for the select component.\nConsider providing a value that matches one of the available options or ''.\nThe available values are `XML`, `JSON`."
+  },
+  {
+   "type": "warning",
+   "text": "MUI: You have provided an out-of-range value `null` for the select (name=\"mapping_package_id\") component.\nConsider providing a value that matches one of the available options or ''.\nThe available values are ``, `6b140b89eb687b428af7d848`."
+  }
+ ],
+ "page_errors": []
+}

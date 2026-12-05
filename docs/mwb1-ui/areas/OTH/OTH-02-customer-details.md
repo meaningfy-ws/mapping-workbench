@@ -1,0 +1,35 @@
+# OTH-02 Customer details (template, fake data)
+
+| | |
+|---|---|
+| Route | `/app/customers/[customerId]` (any value; ignored) |
+| Reached from | ADM-01.E08/E10 and OTH-01 row links (literal `/app/customers/:customerId`); ADM-03.E08 / OTH-03 Cancel |
+| Roles | any logged-in, verified user |
+| Source | `mapping_workbench/frontend/src/pages/app/customers/[customerId]/index.js:1@6cb1672c` |
+| Images | `img/OTH-02.png` |
+| Capture | [`captures/OTH-02.json`](../../captures/OTH-02.json) |
+
+![OTH-02](../../img/OTH-02.png)
+
+## Works? What it shows
+
+Renders the fake customer "miron.vitold@devias.io" for any id (Basic Details, Payment, Emails, Data
+Management; tabs Invoices and Logs). No backend request. Same page as ADM-02, formatting aside.
+
+## Active elements
+
+| id | maps to | note |
+|---|---|---|
+| OTH-02.E01–E08 | ADM-02.E01–E08 | identical: only the back link, Edit link and tabs do anything |
+
+Check (phase 3): 40 interactive nodes: 12 page nodes (as ADM-02, all matched) and 28 shell nodes.
+
+## States
+
+| State | Image | What it shows |
+|---|---|---|
+| default | `img/OTH-02.png` | fake customer, Details tab |
+
+## Observations
+
+- Reached from ADM-01 rows; template leftover (finding, with ADM-01). No requirement derived.
